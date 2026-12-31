@@ -1,0 +1,182 @@
+{
+  "calibration_n": 300,
+  "audit_n": 600,
+  "raw": {
+    "n": 600,
+    "accuracy": 0.9283333333333333,
+    "mean_confidence": 0.935644926811444,
+    "ece_10": 0.03727217523772239,
+    "brier": 0.05690284241168222,
+    "nll": 0.21898762446327835
+  },
+  "calibrated": {
+    "n": 600,
+    "accuracy": 0.9283333333333333,
+    "mean_confidence": 0.934611521738187,
+    "ece_10": 0.018189289928511963,
+    "brier": 0.056633422437319975,
+    "nll": 0.19464593172238043
+  },
+  "selective_raw": [
+    {
+      "threshold": 0.5,
+      "coverage": 0.9866666666666667,
+      "selective_accuracy": 0.9358108108108109,
+      "accepted": 592,
+      "errors": 38
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.955,
+      "selective_accuracy": 0.9476439790575916,
+      "accepted": 573,
+      "errors": 30
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.9283333333333333,
+      "selective_accuracy": 0.9497307001795332,
+      "accepted": 557,
+      "errors": 28
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.88,
+      "selective_accuracy": 0.9621212121212122,
+      "accepted": 528,
+      "errors": 20
+    },
+    {
+      "threshold": 0.85,
+      "coverage": 0.8333333333333334,
+      "selective_accuracy": 0.964,
+      "accepted": 500,
+      "errors": 18
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.805,
+      "selective_accuracy": 0.9648033126293996,
+      "accepted": 483,
+      "errors": 17
+    },
+    {
+      "threshold": 0.95,
+      "coverage": 0.7583333333333333,
+      "selective_accuracy": 0.9736263736263736,
+      "accepted": 455,
+      "errors": 12
+    }
+  ],
+  "selective_calibrated": [
+    {
+      "threshold": 0.5,
+      "coverage": 0.985,
+      "selective_accuracy": 0.934010152284264,
+      "accepted": 591,
+      "errors": 39
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.975,
+      "selective_accuracy": 0.9367521367521368,
+      "accepted": 585,
+      "errors": 37
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.9566666666666667,
+      "selective_accuracy": 0.9442508710801394,
+      "accepted": 574,
+      "errors": 32
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.9183333333333333,
+      "selective_accuracy": 0.9528130671506352,
+      "accepted": 551,
+      "errors": 26
+    },
+    {
+      "threshold": 0.85,
+      "coverage": 0.8833333333333333,
+      "selective_accuracy": 0.9641509433962264,
+      "accepted": 530,
+      "errors": 19
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.8133333333333334,
+      "selective_accuracy": 0.9733606557377049,
+      "accepted": 488,
+      "errors": 13
+    },
+    {
+      "threshold": 0.95,
+      "coverage": 0.6833333333333333,
+      "selective_accuracy": 0.9878048780487805,
+      "accepted": 410,
+      "errors": 5
+    }
+  ],
+  "calibrator": {
+    "mean": [
+      5.240415484216143,
+      0.8786073000770436,
+      0.20110720300320017,
+      0.3560379880259885,
+      0.12424240001108006,
+      0.34,
+      2.5776937030800897,
+      1.5363981007940368,
+      1.5514701240130788,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.76
+    ],
+    "scale": [
+      3.4271868547622026,
+      0.22369158137514084,
+      0.2976038254363203,
+      0.12163487795617911,
+      0.12165131149386824,
+      0.6716149690608948,
+      1.1956362137591066,
+      0.9293426890579163,
+      0.27291219846245524,
+      0.4714045207910322,
+      0.47140452079103096,
+      0.4270831300812526
+    ],
+    "coef": [
+      0.5257543565268328,
+      0.44427903121802964,
+      -0.19970474480075195,
+      -0.13399102524081616,
+      -0.20502636631254836,
+      0.3655608154941456,
+      -0.49715896839768436,
+      0.6292014309172226,
+      0.030336267535897445,
+      0.06849003453123995,
+      -0.5408806980221805,
+      0.6390436972064901
+    ],
+    "intercept": 3.731976702858482,
+    "C": 0.3
+  },
+  "feature_names": [
+    "llm_logit_confidence",
+    "llm_prob_margin",
+    "llm_entropy",
+    "retrieval_top1",
+    "retrieval_margin",
+    "llm_choice_index",
+    "log_n_candidates",
+    "log_answer_size",
+    "log_shortlist_size",
+    "is_two_hop",
+    "is_three_hop",
+    "llm_agrees_with_retrieval_top1"
+  ]
+}

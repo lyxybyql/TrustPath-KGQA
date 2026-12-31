@@ -1,0 +1,5343 @@
+[
+  {
+    "hop": 1,
+    "question": "describe [Can't Buy Me Love]",
+    "subject": "Can't Buy Me Love",
+    "answers": [
+      "patrick dempsey",
+      "steve rash",
+      "beatles",
+      "high school"
+    ],
+    "relations": [
+      "has_tags"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 12891
+  },
+  {
+    "hop": 1,
+    "question": "what words describe [Matewan]",
+    "subject": "Matewan",
+    "answers": [
+      "coal miners",
+      "john sayles",
+      "west virginia"
+    ],
+    "relations": [
+      "has_tags"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 17426
+  },
+  {
+    "hop": 1,
+    "question": "which words describe [Deadheads]",
+    "subject": "Deadheads",
+    "answers": [
+      "comedy",
+      "zombie"
+    ],
+    "relations": [
+      "has_tags"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 18184
+  },
+  {
+    "hop": 1,
+    "question": "which words describe [Norma Rae]",
+    "subject": "Norma Rae",
+    "answers": [
+      "sally field",
+      "union",
+      "martin ritt",
+      "small town",
+      "beau bridges"
+    ],
+    "relations": [
+      "has_tags"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 19748
+  },
+  {
+    "hop": 1,
+    "question": "which words describe [Meet Bill]",
+    "subject": "Meet Bill",
+    "answers": [
+      "aaron eckhart",
+      "jessica alba"
+    ],
+    "relations": [
+      "has_tags"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 16341
+  },
+  {
+    "hop": 1,
+    "question": "what words describe [Série noire]",
+    "subject": "Série noire",
+    "answers": [
+      "alain corneau"
+    ],
+    "relations": [
+      "has_tags"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 18285
+  },
+  {
+    "hop": 1,
+    "question": "what did [John Irvin] direct",
+    "subject": "John Irvin",
+    "answers": [
+      "The Fourth Angel",
+      "Shiner",
+      "Ghost Story",
+      "A Month by the Lake",
+      "Turtle Diary",
+      "City of Industry",
+      "Hamburger Hill",
+      "Raw Deal",
+      "Next of Kin",
+      "Widows' Peak",
+      "When Trumpets Fade",
+      "The Dogs of War"
+    ],
+    "relations": [
+      "directed_by_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 59487
+  },
+  {
+    "hop": 1,
+    "question": "what did [Richard Whorf] direct",
+    "subject": "Richard Whorf",
+    "answers": [
+      "Champagne for Caesar"
+    ],
+    "relations": [
+      "directed_by_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 59805
+  },
+  {
+    "hop": 1,
+    "question": "[Zero Chou] directed which films",
+    "subject": "Zero Chou",
+    "answers": [
+      "Spider Lilies"
+    ],
+    "relations": [
+      "directed_by_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 60824
+  },
+  {
+    "hop": 1,
+    "question": "[David Lane] directed which films",
+    "subject": "David Lane",
+    "answers": [
+      "Thunderbird 6"
+    ],
+    "relations": [
+      "directed_by_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 61783
+  },
+  {
+    "hop": 1,
+    "question": "which films did [Sheldon Renan] direct",
+    "subject": "Sheldon Renan",
+    "answers": [
+      "The Killing of America"
+    ],
+    "relations": [
+      "directed_by_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 60623
+  },
+  {
+    "hop": 1,
+    "question": "which films did [Sacha Gervasi] direct",
+    "subject": "Sacha Gervasi",
+    "answers": [
+      "Hitchcock"
+    ],
+    "relations": [
+      "directed_by_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 63101
+  },
+  {
+    "hop": 1,
+    "question": "which film did [Peyo] write",
+    "subject": "Peyo",
+    "answers": [
+      "The Smurfs 2",
+      "The Smurfs"
+    ],
+    "relations": [
+      "written_by_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 11753
+  },
+  {
+    "hop": 1,
+    "question": "what films did [Ben Queen] write",
+    "subject": "Ben Queen",
+    "answers": [
+      "Cars 2"
+    ],
+    "relations": [
+      "written_by_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 7034
+  },
+  {
+    "hop": 1,
+    "question": "what film did [Kamir Aïnouz] write",
+    "subject": "Kamir Aïnouz",
+    "answers": [
+      "LOL"
+    ],
+    "relations": [
+      "written_by_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 10177
+  },
+  {
+    "hop": 1,
+    "question": "what film did [Louis Begley] write",
+    "subject": "Louis Begley",
+    "answers": [
+      "About Schmidt"
+    ],
+    "relations": [
+      "written_by_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 7845
+  },
+  {
+    "hop": 1,
+    "question": "what films did [Dino Buzzati] write",
+    "subject": "Dino Buzzati",
+    "answers": [
+      "The Desert of the Tartars"
+    ],
+    "relations": [
+      "written_by_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 8767
+  },
+  {
+    "hop": 1,
+    "question": "what films did [Keith Reddin] write",
+    "subject": "Keith Reddin",
+    "answers": [
+      "The Alarmist"
+    ],
+    "relations": [
+      "written_by_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 8856
+  },
+  {
+    "hop": 1,
+    "question": "what films are about [libya]",
+    "subject": "libya",
+    "answers": [
+      "Lion of the Desert"
+    ],
+    "relations": [
+      "has_tags_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 1144
+  },
+  {
+    "hop": 1,
+    "question": "what films are about [tennis]",
+    "subject": "tennis",
+    "answers": [
+      "Wimbledon",
+      "Strangers on a Train"
+    ],
+    "relations": [
+      "has_tags_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 3323
+  },
+  {
+    "hop": 1,
+    "question": "which movies are about [refugee]",
+    "subject": "refugee",
+    "answers": [
+      "In This World",
+      "Children of Men",
+      "Hotel Rwanda"
+    ],
+    "relations": [
+      "has_tags_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 2190
+  },
+  {
+    "hop": 1,
+    "question": "who directed [Charade]",
+    "subject": "Charade",
+    "answers": [
+      "Stanley Donen"
+    ],
+    "relations": [
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 78409
+  },
+  {
+    "hop": 1,
+    "question": "who directed [The Reaping]",
+    "subject": "The Reaping",
+    "answers": [
+      "Stephen Hopkins"
+    ],
+    "relations": [
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 86584
+  },
+  {
+    "hop": 1,
+    "question": "which person directed [Juno]",
+    "subject": "Juno",
+    "answers": [
+      "Jason Reitman"
+    ],
+    "relations": [
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 82817
+  },
+  {
+    "hop": 1,
+    "question": "the director of [Flypaper] was",
+    "subject": "Flypaper",
+    "answers": [
+      "Rob Minkoff"
+    ],
+    "relations": [
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 87348
+  },
+  {
+    "hop": 1,
+    "question": "the director of [Overboard] was",
+    "subject": "Overboard",
+    "answers": [
+      "Garry Marshall"
+    ],
+    "relations": [
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 77257
+  },
+  {
+    "hop": 1,
+    "question": "who directed [Not Safe for Work]",
+    "subject": "Not Safe for Work",
+    "answers": [
+      "Joe Johnston"
+    ],
+    "relations": [
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 77081
+  },
+  {
+    "hop": 1,
+    "question": "who directed [Romeo Is Bleeding]",
+    "subject": "Romeo Is Bleeding",
+    "answers": [
+      "Peter Medak"
+    ],
+    "relations": [
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 80868
+  },
+  {
+    "hop": 1,
+    "question": "who directed the film [Max Payne]",
+    "subject": "Max Payne",
+    "answers": [
+      "John Moore"
+    ],
+    "relations": [
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 76418
+  },
+  {
+    "hop": 1,
+    "question": "who's the director of [Flashback]",
+    "subject": "Flashback",
+    "answers": [
+      "Franco Amurri"
+    ],
+    "relations": [
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 78061
+  },
+  {
+    "hop": 1,
+    "question": "which person directed [Enemy Mine]",
+    "subject": "Enemy Mine",
+    "answers": [
+      "Wolfgang Petersen"
+    ],
+    "relations": [
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 85644
+  },
+  {
+    "hop": 1,
+    "question": "who directed the film [Out of Time]",
+    "subject": "Out of Time",
+    "answers": [
+      "Carl Franklin"
+    ],
+    "relations": [
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 76327
+  },
+  {
+    "hop": 1,
+    "question": "who's the director of [Best Seller]",
+    "subject": "Best Seller",
+    "answers": [
+      "John Flynn"
+    ],
+    "relations": [
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 83950
+  },
+  {
+    "hop": 1,
+    "question": "who directed the movie [China Seas]",
+    "subject": "China Seas",
+    "answers": [
+      "Tay Garnett"
+    ],
+    "relations": [
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 82078
+  },
+  {
+    "hop": 1,
+    "question": "the director of [The Snake Pit] was",
+    "subject": "The Snake Pit",
+    "answers": [
+      "Anatole Litvak"
+    ],
+    "relations": [
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 82442
+  },
+  {
+    "hop": 1,
+    "question": "which person directed [Street Scene]",
+    "subject": "Street Scene",
+    "answers": [
+      "King Vidor"
+    ],
+    "relations": [
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 85701
+  },
+  {
+    "hop": 1,
+    "question": "who wrote [The Cat's Meow]",
+    "subject": "The Cat's Meow",
+    "answers": [
+      "Steven Peros"
+    ],
+    "relations": [
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 37874
+  },
+  {
+    "hop": 1,
+    "question": "who wrote the movie [The Fixer]",
+    "subject": "The Fixer",
+    "answers": [
+      "Bernard Malamud"
+    ],
+    "relations": [
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 44249
+  },
+  {
+    "hop": 1,
+    "question": "who wrote [East Side, West Side]",
+    "subject": "East Side, West Side",
+    "answers": [
+      "Marcia Davenport",
+      "Isobel Lennart"
+    ],
+    "relations": [
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 36002
+  },
+  {
+    "hop": 1,
+    "question": "which person wrote [Enchantment]",
+    "subject": "Enchantment",
+    "answers": [
+      "Rumer Godden"
+    ],
+    "relations": [
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 45306
+  },
+  {
+    "hop": 1,
+    "question": "who was [The Penalty] written by",
+    "subject": "The Penalty",
+    "answers": [
+      "Charles Kenyon",
+      "Gouverneur Morris"
+    ],
+    "relations": [
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 44455
+  },
+  {
+    "hop": 1,
+    "question": "who wrote the film [Pigskin Parade]",
+    "subject": "Pigskin Parade",
+    "answers": [
+      "William M. Conselman",
+      "Nat Perrin",
+      "Jack Yellen",
+      "Arthur Sheekman",
+      "Harry Tugend"
+    ],
+    "relations": [
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 39924
+  },
+  {
+    "hop": 1,
+    "question": "what film genre is [Bounce]",
+    "subject": "Bounce",
+    "answers": [
+      "Drama"
+    ],
+    "relations": [
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 53505
+  },
+  {
+    "hop": 1,
+    "question": "what film genre is [Snitch]",
+    "subject": "Snitch",
+    "answers": [
+      "Drama"
+    ],
+    "relations": [
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 54195
+  },
+  {
+    "hop": 1,
+    "question": "what sort of film is [Charade]",
+    "subject": "Charade",
+    "answers": [
+      "Mystery",
+      "Romance",
+      "Comedy"
+    ],
+    "relations": [
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 51031
+  },
+  {
+    "hop": 1,
+    "question": "what kind of film is [Lincoln]",
+    "subject": "Lincoln",
+    "answers": [
+      "Biography",
+      "Drama"
+    ],
+    "relations": [
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 49552
+  },
+  {
+    "hop": 1,
+    "question": "what kind of movie is [Liliom]",
+    "subject": "Liliom",
+    "answers": [
+      "Fantasy"
+    ],
+    "relations": [
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 55560
+  },
+  {
+    "hop": 1,
+    "question": "what kind of film is [Red Dust]",
+    "subject": "Red Dust",
+    "answers": [
+      "Drama"
+    ],
+    "relations": [
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 49003
+  },
+  {
+    "hop": 1,
+    "question": "what genre of film is [Big Fan]",
+    "subject": "Big Fan",
+    "answers": [
+      "Drama"
+    ],
+    "relations": [
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 48852
+  },
+  {
+    "hop": 1,
+    "question": "what type of film is [Grease 2]",
+    "subject": "Grease 2",
+    "answers": [
+      "Musical"
+    ],
+    "relations": [
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 53182
+  },
+  {
+    "hop": 1,
+    "question": "what sort of film is [Waitress]",
+    "subject": "Waitress",
+    "answers": [
+      "Drama",
+      "Comedy"
+    ],
+    "relations": [
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 52134
+  },
+  {
+    "hop": 1,
+    "question": "when was [Caged] released",
+    "subject": "Caged",
+    "answers": [
+      "1950"
+    ],
+    "relations": [
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 21171
+  },
+  {
+    "hop": 1,
+    "question": "when was [Growth] released",
+    "subject": "Growth",
+    "answers": [
+      "2010"
+    ],
+    "relations": [
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 27443
+  },
+  {
+    "hop": 1,
+    "question": "when was [Aurora] released",
+    "subject": "Aurora",
+    "answers": [
+      "2010"
+    ],
+    "relations": [
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 24905
+  },
+  {
+    "hop": 1,
+    "question": "when was [Curdled] released",
+    "subject": "Curdled",
+    "answers": [
+      "1996"
+    ],
+    "relations": [
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 21228
+  },
+  {
+    "hop": 1,
+    "question": "when was [Tightrope] released",
+    "subject": "Tightrope",
+    "answers": [
+      "1984"
+    ],
+    "relations": [
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 33259
+  },
+  {
+    "hop": 1,
+    "question": "[Highway], when was it released",
+    "subject": "Highway",
+    "answers": [
+      "2014"
+    ],
+    "relations": [
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 31840
+  },
+  {
+    "hop": 1,
+    "question": "when was [All I Desire] released",
+    "subject": "All I Desire",
+    "answers": [
+      "1953"
+    ],
+    "relations": [
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 25186
+  },
+  {
+    "hop": 1,
+    "question": "what was the release year of [Dad]",
+    "subject": "Dad",
+    "answers": [
+      "1989"
+    ],
+    "relations": [
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 23083
+  },
+  {
+    "hop": 1,
+    "question": "[Come Undone], when was it released",
+    "subject": "Come Undone",
+    "answers": [
+      "2010"
+    ],
+    "relations": [
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 31016
+  },
+  {
+    "hop": 1,
+    "question": "what was the release year of [Antz]",
+    "subject": "Antz",
+    "answers": [
+      "1998"
+    ],
+    "relations": [
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 30827
+  },
+  {
+    "hop": 1,
+    "question": "when was the film [Tomcats] released",
+    "subject": "Tomcats",
+    "answers": [
+      "2001"
+    ],
+    "relations": [
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 26122
+  },
+  {
+    "hop": 1,
+    "question": "what does [Lisa Ray] star in",
+    "subject": "Lisa Ray",
+    "answers": [
+      "Cooking with Stella",
+      "I Can't Think Straight",
+      "Bollywood/Hollywood",
+      "The World Unseen"
+    ],
+    "relations": [
+      "starred_actors_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 90509
+  },
+  {
+    "hop": 1,
+    "question": "what does [Candy Ford] act in",
+    "subject": "Candy Ford",
+    "answers": [
+      "The Country Bears"
+    ],
+    "relations": [
+      "starred_actors_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 93744
+  },
+  {
+    "hop": 1,
+    "question": "what does [Cary Elwes] star in",
+    "subject": "Cary Elwes",
+    "answers": [
+      "Hellgate",
+      "The Pentagon Wars",
+      "Hot Shots!",
+      "Quest for Camelot",
+      "The Cat's Meow",
+      "The Alphabet Killer",
+      "The Crush",
+      "Kiss the Girls",
+      "Glory",
+      "The Story of Luke",
+      "Saw"
+    ],
+    "relations": [
+      "starred_actors_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 95106
+  },
+  {
+    "hop": 1,
+    "question": "what does [Adam Baldwin] act in",
+    "subject": "Adam Baldwin",
+    "answers": [
+      "My Bodyguard",
+      "Cohen and Tate",
+      "Radio Flyer",
+      "Full Metal Jacket",
+      "Deadbolt",
+      "Next of Kin",
+      "D.C. Cab"
+    ],
+    "relations": [
+      "starred_actors_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 91536
+  },
+  {
+    "hop": 1,
+    "question": "what does [Joel Gretsch] act in",
+    "subject": "Joel Gretsch",
+    "answers": [
+      "Push"
+    ],
+    "relations": [
+      "starred_actors_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 95684
+  },
+  {
+    "hop": 1,
+    "question": "what does [Susan Dey] appear in",
+    "subject": "Susan Dey",
+    "answers": [
+      "Looker"
+    ],
+    "relations": [
+      "starred_actors_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 93847
+  },
+  {
+    "hop": 1,
+    "question": "who acted in [Holly]",
+    "subject": "Holly",
+    "answers": [
+      "Chris Penn",
+      "Ron Livingston"
+    ],
+    "relations": [
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 63751
+  },
+  {
+    "hop": 1,
+    "question": "who stars in [Memento]",
+    "subject": "Memento",
+    "answers": [
+      "Guy Pearce",
+      "Joe Pantoliano"
+    ],
+    "relations": [
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 66206
+  },
+  {
+    "hop": 1,
+    "question": "who stars in [Cousins]",
+    "subject": "Cousins",
+    "answers": [
+      "Ted Danson",
+      "William Petersen",
+      "Isabella Rossellini",
+      "Sean Young"
+    ],
+    "relations": [
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 70140
+  },
+  {
+    "hop": 1,
+    "question": "who stars in [Chocolat]",
+    "subject": "Chocolat",
+    "answers": [
+      "François Cluzet",
+      "Isaach De Bankolé",
+      "Giulia Boschi"
+    ],
+    "relations": [
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 74450
+  },
+  {
+    "hop": 1,
+    "question": "who acted in [How High]",
+    "subject": "How High",
+    "answers": [
+      "Method Man",
+      "Redman"
+    ],
+    "relations": [
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 72429
+  },
+  {
+    "hop": 1,
+    "question": "who stars in [Iron Man]",
+    "subject": "Iron Man",
+    "answers": [
+      "Gwyneth Paltrow",
+      "Terrence Howard",
+      "Jeff Bridges"
+    ],
+    "relations": [
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 65370
+  },
+  {
+    "hop": 1,
+    "question": "who starred in [Firaaq]",
+    "subject": "Firaaq",
+    "answers": [
+      "Nawazuddin Siddiqui",
+      "Shahana Goswami"
+    ],
+    "relations": [
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 71813
+  },
+  {
+    "hop": 1,
+    "question": "who stars in [Hugo Pool]",
+    "subject": "Hugo Pool",
+    "answers": [
+      "Alyssa Milano"
+    ],
+    "relations": [
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 72362
+  },
+  {
+    "hop": 1,
+    "question": "who starred in [Ironweed]",
+    "subject": "Ironweed",
+    "answers": [
+      "Meryl Streep",
+      "Jack Nicholson",
+      "Michael O'Keefe",
+      "Carroll Baker"
+    ],
+    "relations": [
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 64346
+  },
+  {
+    "hop": 1,
+    "question": "who stars in [Housebound]",
+    "subject": "Housebound",
+    "answers": [
+      "Morgana O'Reilly"
+    ],
+    "relations": [
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 72326
+  },
+  {
+    "hop": 1,
+    "question": "what language is [North Face] in",
+    "subject": "North Face",
+    "answers": [
+      "German"
+    ],
+    "relations": [
+      "in_language"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 46418
+  },
+  {
+    "hop": 1,
+    "question": "what language is [French Kiss] in",
+    "subject": "French Kiss",
+    "answers": [
+      "French"
+    ],
+    "relations": [
+      "in_language"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 46508
+  },
+  {
+    "hop": 1,
+    "question": "what did audiences think of [Rustlers' Rhapsody]",
+    "subject": "Rustlers' Rhapsody",
+    "answers": [
+      "good"
+    ],
+    "relations": [
+      "has_imdb_rating"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 34507
+  },
+  {
+    "hop": 1,
+    "question": "how popular was [The Virgin Spring]",
+    "subject": "The Virgin Spring",
+    "answers": [
+      "famous"
+    ],
+    "relations": [
+      "has_imdb_votes"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 45623
+  },
+  {
+    "hop": 2,
+    "question": "what types are the movies written by [Guy Trosper]",
+    "subject": "Guy Trosper",
+    "answers": [
+      "Biography",
+      "Music",
+      "Musical",
+      "Drama",
+      "Western",
+      "Comedy"
+    ],
+    "relations": [
+      "written_by_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 6095
+  },
+  {
+    "hop": 2,
+    "question": "what types are the films written by [Eliot Asinof]",
+    "subject": "Eliot Asinof",
+    "answers": [
+      "Sport",
+      "Drama"
+    ],
+    "relations": [
+      "written_by_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 44607
+  },
+  {
+    "hop": 2,
+    "question": "who are the actors of the director [David Green]",
+    "subject": "David Green",
+    "answers": [
+      "Sean Young",
+      "Nicolas Cage",
+      "Tommy Lee Jones"
+    ],
+    "relations": [
+      "directed_by_inv",
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 69923
+  },
+  {
+    "hop": 2,
+    "question": "who acted in the films directed by [Mamoru Oshii]",
+    "subject": "Mamoru Oshii",
+    "answers": [
+      "Atsuko Tanaka"
+    ],
+    "relations": [
+      "directed_by_inv",
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 42778
+  },
+  {
+    "hop": 2,
+    "question": "who starred in the movies directed by [Ralph Levy]",
+    "subject": "Ralph Levy",
+    "answers": [
+      "Jennifer Tilly",
+      "Rod Taylor",
+      "David Niven",
+      "Denis Leary",
+      "Shirley Jones",
+      "Marlon Brando",
+      "Doris Day",
+      "William Hurt"
+    ],
+    "relations": [
+      "directed_by_inv",
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 94580
+  },
+  {
+    "hop": 2,
+    "question": "who are the actors of the director [Kimble Rendall]",
+    "subject": "Kimble Rendall",
+    "answers": [
+      "Kylie Minogue",
+      "Molly Ringwald"
+    ],
+    "relations": [
+      "directed_by_inv",
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 94789
+  },
+  {
+    "hop": 2,
+    "question": "who directed films together with [Mario Bava]",
+    "subject": "Mario Bava",
+    "answers": [
+      "Jacques Tourneur",
+      "John Frankenheimer"
+    ],
+    "relations": [
+      "directed_by_inv",
+      "directed_by"
+    ],
+    "best_f1": 0.8,
+    "margin": 0.8,
+    "train_index": 21087
+  },
+  {
+    "hop": 2,
+    "question": "when did the movies acted by [Rex Reason] release",
+    "subject": "Rex Reason",
+    "answers": [
+      "1955"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 36169
+  },
+  {
+    "hop": 2,
+    "question": "when were the films acted by [Alexa Jago] released",
+    "subject": "Alexa Jago",
+    "answers": [
+      "1999"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 98611
+  },
+  {
+    "hop": 2,
+    "question": "when were the movies starred by [Om Puri] released",
+    "subject": "Om Puri",
+    "answers": [
+      "2001",
+      "2014",
+      "2009",
+      "1999",
+      "1992",
+      "2011",
+      "2010"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 48045
+  },
+  {
+    "hop": 2,
+    "question": "when did the movies acted by [George Burns] release",
+    "subject": "George Burns",
+    "answers": [
+      "1994",
+      "1984",
+      "1937",
+      "1977",
+      "1980",
+      "1934",
+      "1988",
+      "1979",
+      "1975"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 107433
+  },
+  {
+    "hop": 2,
+    "question": "when did the films starred by [Lea Massari] release",
+    "subject": "Lea Massari",
+    "answers": [
+      "1962",
+      "1960"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 44308
+  },
+  {
+    "hop": 2,
+    "question": "when did the movies acted by [Dalton James] release",
+    "subject": "Dalton James",
+    "answers": [
+      "2007",
+      "1993",
+      "1996"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 76897
+  },
+  {
+    "hop": 2,
+    "question": "when did the films starred by [Susan Swift] release",
+    "subject": "Susan Swift",
+    "answers": [
+      "1977"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 9251
+  },
+  {
+    "hop": 2,
+    "question": "who are co-stars of [Christopher Lee]",
+    "subject": "Christopher Lee",
+    "answers": [
+      "Diane Cilento",
+      "Klaus Kinski",
+      "Matt Frewer",
+      "Matt Clark",
+      "John Hannah",
+      "Barbara Ewing",
+      "Richard Greene",
+      "Roger Moore",
+      "Richard Roundtree",
+      "Boris Karloff",
+      "Douglas Wilmer",
+      "Dennis Waterman",
+      "Jenny Hanley",
+      "Christian Bale",
+      "Rachel Weisz",
+      "Telly Savalas",
+      "Charlton Heston",
+      "Brendan Fraser",
+      "Zita Johann",
+      "Wendy Barrie",
+      "Edward Woodward",
+      "Stephanie Beacham",
+      "Arnold Vosloo",
+      "Peter Cushing",
+      "Charles Gray",
+      "Vincent Price",
+      "Ike Eisenmann",
+      "Alberto de Mendoza",
+      "Denholm Elliott",
+      "Roddy McDowall",
+      "Lorna Heilbron",
+      "Nyree Dawn Porter",
+      "Rupert Davies",
+      "Richard Widmark",
+      "Bette Davis",
+      "Kerwin Mathews",
+      "Hilary Swank",
+      "Oliver Reed",
+      "Jackie Cooper",
+      "Tsai Chin",
+      "Leon Greene",
+      "Richard Pasco",
+      "Anton Diffring",
+      "Veronica Carlson",
+      "Chuck Norris",
+      "Kim Richards",
+      "Britt Ekland",
+      "Barbara Shelley",
+      "Nigel Bruce",
+      "David Carradine",
+      "Robert Newton",
+      "Nicolas Cage",
+      "André Morell",
+      "Kenneth Welsh",
+      "Bobby Driscoll",
+      "Glenn Corbett",
+      "Honor Blackman",
+      "Jeffrey Dean Morgan",
+      "Herbert Lom",
+      "Wallace Beery",
+      "David Manners",
+      "Basil Rathbone"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "starred_actors"
+    ],
+    "best_f1": 0.992,
+    "margin": 0.992,
+    "train_index": 3644
+  },
+  {
+    "hop": 2,
+    "question": "who co-starred with [Yul Brynner]",
+    "subject": "Yul Brynner",
+    "answers": [
+      "Leonard Nimoy",
+      "Peter Fonda",
+      "Anne Baxter",
+      "Charlton Heston",
+      "Deborah Kerr",
+      "Steve McQueen",
+      "Tony Curtis",
+      "James Brolin",
+      "Robert Fuller",
+      "Charles Boyer",
+      "Jason Robards",
+      "Helen Hayes",
+      "Akim Tamiroff",
+      "Arthur Hill",
+      "Charles Bronson",
+      "Inger Stevens",
+      "Blythe Danner",
+      "Warren Oates",
+      "Franciska Gaal",
+      "Meg Ryan",
+      "Richard Benjamin",
+      "Fredric March",
+      "Christopher Lloyd",
+      "Margot Grahame",
+      "Richard Crenna",
+      "Robert Mitchum",
+      "Edward G. Robinson",
+      "George Segal",
+      "Kelsey Grammer",
+      "Ingrid Bergman",
+      "Eli Wallach",
+      "Marlon Brando",
+      "Janet Margolin",
+      "Claire Bloom",
+      "Herbert Lom",
+      "Trevor Howard",
+      "John Cusack"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "starred_actors"
+    ],
+    "best_f1": 0.9866666666666667,
+    "margin": 0.9866666666666667,
+    "train_index": 82522
+  },
+  {
+    "hop": 2,
+    "question": "who appeared in the same movie with [Elvis Presley]",
+    "subject": "Elvis Presley",
+    "answers": [
+      "Mickey Shaughnessy",
+      "Nancy Sinatra",
+      "Juliet Prowse",
+      "Shelley Fabares",
+      "Donna Douglas",
+      "Dodie Marshall",
+      "Millie Perkins",
+      "Barbara Eden",
+      "Nathan Lane",
+      "Richard Egan",
+      "Judy Tyler",
+      "Walter Matthau",
+      "Bill Bixby",
+      "Hope Lange",
+      "Carolyn Jones",
+      "Debra Paget",
+      "Lizabeth Scott",
+      "Michelle Pfeiffer",
+      "Ursula Andress",
+      "Al Pacino",
+      "Tuesday Weld",
+      "Pat Priest",
+      "David Paul",
+      "Mary Tyler Moore",
+      "Wendell Corey",
+      "Robert Ivers"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "starred_actors"
+    ],
+    "best_f1": 0.9811320754716981,
+    "margin": 0.9811320754716981,
+    "train_index": 113216
+  },
+  {
+    "hop": 2,
+    "question": "who appeared in the same movie with [Chris Pine]",
+    "subject": "Chris Pine",
+    "answers": [
+      "Isla Fisher",
+      "Eric Bana",
+      "Kim Coates",
+      "Alec Baldwin",
+      "Elizabeth Banks",
+      "Jacqueline Obradors",
+      "Michael Hall D'Addario",
+      "Wesley Snipes",
+      "Lou Taylor Pucci",
+      "Jude Law",
+      "Karl Urban",
+      "Piper Perabo",
+      "Samaire Armstrong",
+      "Stuart Wilson",
+      "Michelle Pfeiffer",
+      "Eddie Kaye Thomas",
+      "Reese Witherspoon",
+      "Zachary Quinto",
+      "Alan Rickman",
+      "Emily VanCamp",
+      "Zoe Saldana",
+      "Denzel Washington",
+      "Leonard Nimoy",
+      "Lindsay Lohan",
+      "Tom Hardy"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "starred_actors"
+    ],
+    "best_f1": 0.9803921568627451,
+    "margin": 0.9803921568627451,
+    "train_index": 10403
+  },
+  {
+    "hop": 2,
+    "question": "the actor [Paul Douglas] starred together with who",
+    "subject": "Paul Douglas",
+    "answers": [
+      "Grace Kelly",
+      "Robert Ryan",
+      "Janet Leigh",
+      "Richard Basehart",
+      "Jack Palance",
+      "John Ericson",
+      "Leslie Phillips",
+      "Anthony Franciosa",
+      "Tony Danza",
+      "Richard Widmark",
+      "Stewart Granger",
+      "Debra Paget",
+      "Christopher Lloyd",
+      "Montgomery Clift",
+      "Marilyn Monroe",
+      "Barbara Bel Geddes",
+      "Eva Bartok",
+      "Danny Glover",
+      "Jean Simmons",
+      "Barbara Stanwyck",
+      "Judy Holliday",
+      "Debbie Reynolds",
+      "Tony Randall"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "starred_actors"
+    ],
+    "best_f1": 0.9787234042553191,
+    "margin": 0.9787234042553191,
+    "train_index": 2005
+  },
+  {
+    "hop": 2,
+    "question": "who directed the films written by [Andrea Gibb]",
+    "subject": "Andrea Gibb",
+    "answers": [
+      "Shona Auerbach"
+    ],
+    "relations": [
+      "written_by_inv",
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 51590
+  },
+  {
+    "hop": 2,
+    "question": "who directed the films written by [Don Houghton]",
+    "subject": "Don Houghton",
+    "answers": [
+      "Alan Gibson"
+    ],
+    "relations": [
+      "written_by_inv",
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 49926
+  },
+  {
+    "hop": 2,
+    "question": "who directed the films written by [Tony Marchant]",
+    "subject": "Tony Marchant",
+    "answers": [
+      "Richard Spence",
+      "Alex Chapple"
+    ],
+    "relations": [
+      "written_by_inv",
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 107016
+  },
+  {
+    "hop": 2,
+    "question": "who directed the movies written by [Robert Gosnell]",
+    "subject": "Robert Gosnell",
+    "answers": [
+      "J. Lee Thompson"
+    ],
+    "relations": [
+      "written_by_inv",
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 21230
+  },
+  {
+    "hop": 2,
+    "question": "who directed the films starred by [Judy Tyler]",
+    "subject": "Judy Tyler",
+    "answers": [
+      "Richard Thorpe"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 19890
+  },
+  {
+    "hop": 2,
+    "question": "who directed the movies acted by [Chic Johnson]",
+    "subject": "Chic Johnson",
+    "answers": [
+      "H.C. Potter"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 50600
+  },
+  {
+    "hop": 2,
+    "question": "who directed the movies acted by [Teddy Geiger]",
+    "subject": "Teddy Geiger",
+    "answers": [
+      "Peter Cattaneo"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 46533
+  },
+  {
+    "hop": 2,
+    "question": "who directed the films starred by [Bitty Schram]",
+    "subject": "Bitty Schram",
+    "answers": [
+      "Robert M. Young",
+      "Max Ophüls"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 34073
+  },
+  {
+    "hop": 2,
+    "question": "who directed the films starred by [Adolph Caesar]",
+    "subject": "Adolph Caesar",
+    "answers": [
+      "Norman Jewison"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 75730
+  },
+  {
+    "hop": 2,
+    "question": "who directed the films starred by [Michael Gough]",
+    "subject": "Michael Gough",
+    "answers": [
+      "John Lemont"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 89551
+  },
+  {
+    "hop": 2,
+    "question": "who directed the movies acted by [Mercedes McNab]",
+    "subject": "Mercedes McNab",
+    "answers": [
+      "Ingmar Bergman"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 93449
+  },
+  {
+    "hop": 2,
+    "question": "which person directed the films acted by [Arthur Hill]",
+    "subject": "Arthur Hill",
+    "answers": [
+      "Richard T. Heffron",
+      "Robert Wise",
+      "Richard Lester"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 20262
+  },
+  {
+    "hop": 2,
+    "question": "the films acted by [Aamir Khan] were in which languages",
+    "subject": "Aamir Khan",
+    "answers": [
+      "Hindi",
+      "English"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "in_language"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 31859
+  },
+  {
+    "hop": 2,
+    "question": "what types are the films starred by [Tony Danza]",
+    "subject": "Tony Danza",
+    "answers": [
+      "Drama",
+      "Comedy"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 60544
+  },
+  {
+    "hop": 2,
+    "question": "what types are the movies starred by [Nina Hoss]",
+    "subject": "Nina Hoss",
+    "answers": [
+      "Horror"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 66952
+  },
+  {
+    "hop": 2,
+    "question": "what types are the movies starred by [Alice Faye]",
+    "subject": "Alice Faye",
+    "answers": [
+      "Musical",
+      "Drama",
+      "Music"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 28000
+  },
+  {
+    "hop": 2,
+    "question": "what are the genres of the films starred by [Cher]",
+    "subject": "Cher",
+    "answers": [
+      "Fantasy",
+      "Drama",
+      "Music",
+      "Comedy"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 94520
+  },
+  {
+    "hop": 2,
+    "question": "what types are the films starred by [Darryl Jones]",
+    "subject": "Darryl Jones",
+    "answers": [
+      "Documentary",
+      "Music"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 67521
+  },
+  {
+    "hop": 2,
+    "question": "which films have the same director of [Paid]",
+    "subject": "Paid",
+    "answers": [
+      "Saratoga Trunk",
+      "The Stratton Story",
+      "The Pride of the Yankees",
+      "Command Decision",
+      "Casanova Brown",
+      "The Devil and Miss Jones",
+      "For Whom the Bell Tolls",
+      "Our Town",
+      "Kings Row",
+      "A Night at the Opera",
+      "Goodbye, Mr. Chips",
+      "Gone with the Wind"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv"
+    ],
+    "best_f1": 0.96,
+    "margin": 0.9580897803247374,
+    "train_index": 86226
+  },
+  {
+    "hop": 2,
+    "question": "what are the films that are directed by the same director of [Her Highness and the Bellboy]",
+    "subject": "Her Highness and the Bellboy",
+    "answers": [
+      "A Date with Judy",
+      "The Prodigal",
+      "How the West Was Won",
+      "Knights of the Round Table",
+      "Above Suspicion",
+      "The Great Caruso",
+      "Man-Proof",
+      "Challenge to Lassie",
+      "Ivanhoe",
+      "Barnacle Bill",
+      "Carbine Williams",
+      "Double Wedding",
+      "Night Must Fall",
+      "All the Brothers Were Valiant",
+      "The Thin Man Goes Home",
+      "Malaya",
+      "The Prisoner of Zenda",
+      "Jailhouse Rock",
+      "Black Hand",
+      "Three Little Words"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv"
+    ],
+    "best_f1": 0.975609756097561,
+    "margin": 0.9561922803694056,
+    "train_index": 47209
+  },
+  {
+    "hop": 2,
+    "question": "the director of [Ripley Under Ground] is also the director of which films",
+    "subject": "Ripley Under Ground",
+    "answers": [
+      "Stop! Or My Mom Will Shoot",
+      "The 6th Day",
+      "Tomorrow Never Dies",
+      "The Best of Times",
+      "Spinning Boris",
+      "Shoot to Kill",
+      "Terror Train",
+      "Air America",
+      "And the Band Played On"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv"
+    ],
+    "best_f1": 0.9473684210526315,
+    "margin": 0.9473684210526315,
+    "train_index": 38966
+  },
+  {
+    "hop": 2,
+    "question": "which movies share the same director of [The Dogs of War]",
+    "subject": "The Dogs of War",
+    "answers": [
+      "The Fourth Angel",
+      "Shiner",
+      "Ghost Story",
+      "A Month by the Lake",
+      "Turtle Diary",
+      "City of Industry",
+      "Hamburger Hill",
+      "Raw Deal",
+      "Next of Kin",
+      "Widows' Peak",
+      "When Trumpets Fade"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv"
+    ],
+    "best_f1": 0.9565217391304348,
+    "margin": 0.9466207490314249,
+    "train_index": 84228
+  },
+  {
+    "hop": 2,
+    "question": "which films have the same director of [David Copperfield]",
+    "subject": "David Copperfield",
+    "answers": [
+      "I'll Be Seeing You",
+      "Sylvia Scarlett",
+      "The Philadelphia Story",
+      "The Women",
+      "Girls About Town",
+      "The Actress",
+      "Wild Is the Wind",
+      "My Fair Lady",
+      "A Double Life",
+      "Zaza",
+      "Romeo and Juliet",
+      "Born Yesterday",
+      "Pat and Mike",
+      "Gaslight",
+      "Edward, My Son",
+      "A Star Is Born",
+      "What Price Hollywood?",
+      "One Hour with You",
+      "Adam's Rib",
+      "Les Girls",
+      "A Woman's Face",
+      "Dinner at Eight",
+      "The Marrying Kind",
+      "Let's Make Love",
+      "Holiday",
+      "Bhowani Junction",
+      "Travels with My Aunt",
+      "Little Women",
+      "Keeper of the Flame",
+      "It Should Happen to You",
+      "The Chapman Report",
+      "Camille",
+      "Rich and Famous",
+      "Gone with the Wind"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv"
+    ],
+    "best_f1": 0.9855072463768116,
+    "margin": 0.9417394062245756,
+    "train_index": 65947
+  },
+  {
+    "hop": 2,
+    "question": "which movies have the same director of [The Chocolate Soldier]",
+    "subject": "The Chocolate Soldier",
+    "answers": [
+      "Broadway Melody of 1936",
+      "The Maltese Falcon",
+      "Blonde Crazy",
+      "Ziegfeld Follies",
+      "It Happened on Fifth Avenue",
+      "The Alligator People",
+      "Taxi!",
+      "Starlift",
+      "Always Leave Them Laughing",
+      "Lady Killer",
+      "Broadway Rhythm",
+      "Barbary Coast Gent",
+      "Kid Millions",
+      "Born to Dance",
+      "On Moonlight Bay",
+      "Three Sailors and a Girl",
+      "The West Point Story",
+      "Phantom of the Rue Morgue",
+      "Broadway Melody of 1938"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv"
+    ],
+    "best_f1": 0.9743589743589743,
+    "margin": 0.9363154960981048,
+    "train_index": 40158
+  },
+  {
+    "hop": 2,
+    "question": "which screenwriters co-wrote movies with [Arthur T. Horman]",
+    "subject": "Arthur T. Horman",
+    "answers": [
+      "Alfred Neumann",
+      "Roland Gillett",
+      "Norman Reilly Raine",
+      "Dwight Taylor",
+      "Robert Siodmak",
+      "Richard Macaulay"
+    ],
+    "relations": [
+      "written_by_inv",
+      "written_by"
+    ],
+    "best_f1": 0.9230769230769231,
+    "margin": 0.9230769230769231,
+    "train_index": 45149
+  },
+  {
+    "hop": 2,
+    "question": "what types are the movies directed by [Brett Simon]",
+    "subject": "Brett Simon",
+    "answers": [
+      "Comedy"
+    ],
+    "relations": [
+      "directed_by_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 69038
+  },
+  {
+    "hop": 2,
+    "question": "what genres are the movies directed by [Rob Pritts] in",
+    "subject": "Rob Pritts",
+    "answers": [
+      "Comedy"
+    ],
+    "relations": [
+      "directed_by_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 12790
+  },
+  {
+    "hop": 2,
+    "question": "what genres are the movies directed by [Olle Hellbom] in",
+    "subject": "Olle Hellbom",
+    "answers": [
+      "Fantasy"
+    ],
+    "relations": [
+      "directed_by_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 69670
+  },
+  {
+    "hop": 2,
+    "question": "the movies directed by [John Erman] were in which genres",
+    "subject": "John Erman",
+    "answers": [
+      "Drama"
+    ],
+    "relations": [
+      "directed_by_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 53249
+  },
+  {
+    "hop": 2,
+    "question": "what genres are the films directed by [John Stevenson] in",
+    "subject": "John Stevenson",
+    "answers": [
+      "Animation",
+      "Action"
+    ],
+    "relations": [
+      "directed_by_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 33292
+  },
+  {
+    "hop": 2,
+    "question": "which films share the same director of [Missionary]",
+    "subject": "Missionary",
+    "answers": [
+      "Dread"
+    ],
+    "relations": [
+      "directed_by",
+      "written_by_inv"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.33333333333333337,
+    "train_index": 91273
+  },
+  {
+    "hop": 2,
+    "question": "who starred in the movies written by [Doug Jung]",
+    "subject": "Doug Jung",
+    "answers": [
+      "Edward Burns",
+      "Rachel Weisz"
+    ],
+    "relations": [
+      "written_by_inv",
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 118243
+  },
+  {
+    "hop": 2,
+    "question": "who acted in the films written by [Michael Korda]",
+    "subject": "Michael Korda",
+    "answers": [
+      "Bette Midler",
+      "Nathan Lane",
+      "Stockard Channing",
+      "David Hyde Pierce"
+    ],
+    "relations": [
+      "written_by_inv",
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 115155
+  },
+  {
+    "hop": 2,
+    "question": "who acted in the movies written by [Jack Kerouac]",
+    "subject": "Jack Kerouac",
+    "answers": [
+      "Sam Riley",
+      "Larry Rivers",
+      "Garrett Hedlund",
+      "Peter Orlovsky",
+      "Amy Adams",
+      "Allen Ginsberg",
+      "Kristen Stewart",
+      "Gregory Corso"
+    ],
+    "relations": [
+      "written_by_inv",
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 5778
+  },
+  {
+    "hop": 2,
+    "question": "what are the movies that have the same screenwriter of [Men of Respect]",
+    "subject": "Men of Respect",
+    "answers": [
+      "Hamlet",
+      "The Taming of the Shrew",
+      "Romeo + Juliet",
+      "Chimes at Midnight",
+      "Romeo and Juliet",
+      "Prospero's Books",
+      "King Lear",
+      "Much Ado About Nothing",
+      "Julius Caesar",
+      "Haider",
+      "King of Texas",
+      "Macbeth",
+      "A Midsummer Night's Dream",
+      "Private Romeo",
+      "The Banquet",
+      "Tempest",
+      "Coriolanus",
+      "Looking for Richard",
+      "Love's Labour's Lost",
+      "O",
+      "As You Like It",
+      "Henry V",
+      "Othello",
+      "The Tempest",
+      "Richard III"
+    ],
+    "relations": [
+      "written_by",
+      "written_by_inv"
+    ],
+    "best_f1": 0.9803921568627451,
+    "margin": 0.972023956025925,
+    "train_index": 93141
+  },
+  {
+    "hop": 2,
+    "question": "which films share the screenwriter with [Double Take]",
+    "subject": "Double Take",
+    "answers": [
+      "Ministry of Fear",
+      "Travels with My Aunt",
+      "Saint Joan",
+      "Our Man in Havana",
+      "Across the Bridge",
+      "The Fallen Idol",
+      "The Third Man",
+      "The Human Factor",
+      "Went the Day Well?",
+      "The End of the Affair",
+      "Brighton Rock",
+      "The Fugitive",
+      "The Quiet American",
+      "Confidential Agent"
+    ],
+    "relations": [
+      "written_by",
+      "written_by_inv"
+    ],
+    "best_f1": 0.9655172413793104,
+    "margin": 0.9647353805505379,
+    "train_index": 2054
+  },
+  {
+    "hop": 2,
+    "question": "the screenwriter of [A Farewell to Arms] also wrote which films",
+    "subject": "A Farewell to Arms",
+    "answers": [
+      "Twentieth Century",
+      "Where the Sidewalk Ends",
+      "Viva Villa!",
+      "To Have and Have Not",
+      "Islands in the Stream",
+      "Nothing Sacred",
+      "Wuthering Heights",
+      "Spellbound",
+      "On Our Merry Way",
+      "The Old Man and the Sea",
+      "The Devil to Pay!",
+      "Whirlpool",
+      "Kiss of Death",
+      "Queen of Outer Space",
+      "His Girl Friday",
+      "Gunga Din",
+      "The Great Gabbo",
+      "The Front Page",
+      "3 Godfathers",
+      "The Killers",
+      "The Sun Also Rises",
+      "For Whom the Bell Tolls",
+      "Dead Reckoning",
+      "No Man of Her Own",
+      "Monkey Business",
+      "The Breaking Point",
+      "The Spanish Earth",
+      "Ride the Pink Horse",
+      "7th Heaven",
+      "Angels Over Broadway",
+      "Tales of Manhattan",
+      "Jungle Book",
+      "Design for Living"
+    ],
+    "relations": [
+      "written_by",
+      "written_by_inv"
+    ],
+    "best_f1": 0.9850746268656716,
+    "margin": 0.9256686862716121,
+    "train_index": 3861
+  },
+  {
+    "hop": 2,
+    "question": "when did the films directed by [Jay Roach] release",
+    "subject": "Jay Roach",
+    "answers": [
+      "2004",
+      "2008",
+      "2000",
+      "2002",
+      "1999",
+      "2012",
+      "2010"
+    ],
+    "relations": [
+      "directed_by_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 46040
+  },
+  {
+    "hop": 2,
+    "question": "when did the movies directed by [Måns Mårlind] release",
+    "subject": "Måns Mårlind",
+    "answers": [
+      "2013"
+    ],
+    "relations": [
+      "directed_by_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 104256
+  },
+  {
+    "hop": 2,
+    "question": "when were the movies directed by [Noam Murro] released",
+    "subject": "Noam Murro",
+    "answers": [
+      "2008"
+    ],
+    "relations": [
+      "directed_by_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 11571
+  },
+  {
+    "hop": 2,
+    "question": "what were the release dates of [Will Finn] directed films",
+    "subject": "Will Finn",
+    "answers": [
+      "2000"
+    ],
+    "relations": [
+      "directed_by_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 100103
+  },
+  {
+    "hop": 2,
+    "question": "when did the films directed by [Chazz Palminteri] release",
+    "subject": "Chazz Palminteri",
+    "answers": [
+      "2004"
+    ],
+    "relations": [
+      "directed_by_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 68167
+  },
+  {
+    "hop": 2,
+    "question": "what languages are the movies directed by [Lewis Milestone] in",
+    "subject": "Lewis Milestone",
+    "answers": [
+      "Japanese",
+      "German"
+    ],
+    "relations": [
+      "directed_by_inv",
+      "in_language"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 43879
+  },
+  {
+    "hop": 2,
+    "question": "the films directed by [Domenico Paolella] were in which languages",
+    "subject": "Domenico Paolella",
+    "answers": [
+      "Italian"
+    ],
+    "relations": [
+      "directed_by_inv",
+      "in_language"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 78921
+  },
+  {
+    "hop": 2,
+    "question": "which films have the same actor of [Beautiful]",
+    "subject": "Beautiful",
+    "answers": [
+      "High Heels and Low Lifes",
+      "Grosse Pointe Blank",
+      "House of Cards",
+      "Undercover Blues",
+      "Return to Me",
+      "Baby Geniuses",
+      "The Accidental Tourist",
+      "Beyond the Lights",
+      "A Breed Apart",
+      "Tarzan",
+      "Body Heat",
+      "An Ideal Husband",
+      "Romancing the Stone",
+      "V.I. Warshawski",
+      "Dazed and Confused",
+      "Prizzi's Honor",
+      "Prince of Central Park",
+      "Hope Springs",
+      "A Cool, Dry Place",
+      "Owning Mahowny",
+      "The Virgin Suicides",
+      "The Jewel of the Nile",
+      "The Man with Two Brains",
+      "How to Eat Fried Worms",
+      "Serial Mom",
+      "Hard Rain",
+      "Harvard Man",
+      "Peggy Sue Got Married",
+      "The War of the Roses",
+      "Hunky Dory",
+      "Crimes of Passion",
+      "Switching Channels"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv"
+    ],
+    "best_f1": 0.9846153846153847,
+    "margin": 0.9804530537100777,
+    "train_index": 16262
+  },
+  {
+    "hop": 2,
+    "question": "the actor in [With Six You Get Eggroll] also appears in which films",
+    "subject": "With Six You Get Eggroll",
+    "answers": [
+      "A Dangerous Woman",
+      "Meteor",
+      "The Portrait of a Lady",
+      "The Man Who Knew Too Much",
+      "Take This Job and Shove It",
+      "Hooper",
+      "Shy People",
+      "Nightfall",
+      "Splitting Heirs",
+      "A Soldier's Daughter Never Cries",
+      "Last of the Dogmen",
+      "Lantana",
+      "5 Against the House",
+      "The Entity",
+      "Pillow Talk",
+      "It Happened to Jane",
+      "The Stunt Man",
+      "The Thrill of It All",
+      "The Parent Trap",
+      "Answers to Nothing",
+      "Hannah and Her Sisters",
+      "Billy Rose's Jumbo",
+      "Young at Heart",
+      "The Pajama Game",
+      "Beaches",
+      "Starlift",
+      "Tin Men",
+      "The Rare Breed",
+      "The Mountain Men",
+      "Calamity Jane",
+      "Nevada Smith",
+      "Hoosiers",
+      "Paris Trout",
+      "Caprice",
+      "Love Me or Leave Me",
+      "The Deadly Companions",
+      "Young Man with a Horn",
+      "Send Me No Flowers",
+      "Julie",
+      "Run of the Arrow",
+      "Teacher's Pet",
+      "The Little Mermaid",
+      "Move Over, Darling",
+      "Tight Spot",
+      "Storm Warning",
+      "Where Were You When the Lights Went Out?",
+      "Romance on the High Seas",
+      "Do Not Disturb",
+      "The Wind and the Lion",
+      "The Glass Bottom Boat",
+      "It's a Great Feeling",
+      "Lover Come Back",
+      "The Tunnel of Love",
+      "That Touch of Mink",
+      "Midnight Lace",
+      "The West Point Story",
+      "Please Don't Eat the Daisies",
+      "Last Summer",
+      "April in Paris",
+      "The Winning Team",
+      "Sharky's Machine"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv"
+    ],
+    "best_f1": 0.991869918699187,
+    "margin": 0.9803353148877526,
+    "train_index": 118279
+  },
+  {
+    "hop": 2,
+    "question": "which movies have the same actor of [Melvin and Howard]",
+    "subject": "Melvin and Howard",
+    "answers": [
+      "The Adventures of Huck Finn",
+      "Reunion",
+      "A Walk in the Woods",
+      "Time After Time",
+      "Strange Invaders",
+      "Cross Creek",
+      "Comes a Horseman",
+      "Divorce American Style",
+      "A Thousand Acres",
+      "The St. Valentine's Day Massacre",
+      "Clifford",
+      "Powder",
+      "Dead of Winter",
+      "Pontiac Moon",
+      "Miss Firecracker",
+      "Any Wednesday",
+      "Romantic Comedy",
+      "The Ballad of Cable Hogue",
+      "Tender Is the Night",
+      "Back to the Future Part III",
+      "Parenthood",
+      "A Big Hand for the Little Lady",
+      "Hour of the Gun",
+      "Isadora",
+      "The Day After",
+      "Julia",
+      "The Proposal",
+      "Nobel Son",
+      "One Magic Christmas",
+      "Once Upon a Time in the West",
+      "Max Dugan Returns",
+      "Dream a Little Dream",
+      "Something Wicked This Way Comes",
+      "The Journey",
+      "The Hanoi Hilton",
+      "More American Graffiti",
+      "It Runs in the Family",
+      "American Graffiti",
+      "The Open Road",
+      "Goin' South",
+      "Raise the Titanic",
+      "Johnny Got His Gun"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv"
+    ],
+    "best_f1": 0.9882352941176471,
+    "margin": 0.9782850453614282,
+    "train_index": 21464
+  },
+  {
+    "hop": 2,
+    "question": "which films share the same actor of [Here on Earth]",
+    "subject": "Here on Earth",
+    "answers": [
+      "The Black Dahlia",
+      "Lucky Number Slevin",
+      "Say It Isn't So",
+      "Just Friends",
+      "A Soldier's Daughter Never Cries",
+      "88 Minutes",
+      "Night Train",
+      "Rollerball",
+      "Black Hawk Down",
+      "Wicker Park",
+      "The Glass House",
+      "American Pie",
+      "Pearl Harbor",
+      "The Faculty",
+      "The Long Weekend",
+      "Joy Ride",
+      "Bunraku",
+      "Resurrecting the Champ",
+      "40 Days and 40 Nights",
+      "The Virgin Suicides",
+      "Finding Bliss",
+      "30 Days of Night",
+      "Hollywood Homicide",
+      "O",
+      "Mozart and the Whale"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv"
+    ],
+    "best_f1": 0.9803921568627451,
+    "margin": 0.9770596169912859,
+    "train_index": 71832
+  },
+  {
+    "hop": 2,
+    "question": "which movies have the same actor of [The Reivers]",
+    "subject": "The Reivers",
+    "answers": [
+      "The Hunter",
+      "Tom Horn",
+      "An Enemy of the People",
+      "The Thomas Crown Affair",
+      "Out of the Blue",
+      "The Cincinnati Kid",
+      "Le Mans",
+      "The Magnificent Seven",
+      "Junior Bonner",
+      "Nevada Smith",
+      "Papillon",
+      "The Getaway",
+      "The Sand Pebbles",
+      "Baby the Rain Must Fall",
+      "Soldier in the Rain",
+      "The Towering Inferno",
+      "Hell Is for Heroes",
+      "Love with the Proper Stranger",
+      "The Great Escape",
+      "Bullitt",
+      "The Blob"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv"
+    ],
+    "best_f1": 0.9767441860465116,
+    "margin": 0.9767441860465116,
+    "train_index": 86951
+  },
+  {
+    "hop": 2,
+    "question": "the actor in [Pie in the Sky] also appears in which films",
+    "subject": "Pie in the Sky",
+    "answers": [
+      "The Big Easy",
+      "Dirty Deeds",
+      "Pope Joan",
+      "Six Days Seven Nights",
+      "Stella",
+      "Return to Paradise",
+      "Raising Arizona",
+      "The Jungle Book 2",
+      "Barton Fink",
+      "The Flintstones",
+      "A Streetcar Named Desire",
+      "Running on Empty",
+      "Don't Tell Mom the Babysitter's Dead",
+      "Gracie's Choice",
+      "The Babe",
+      "Prozac Nation",
+      "Always",
+      "Volcano",
+      "Arachnophobia",
+      "Sea of Love",
+      "Crossworlds",
+      "Born Yesterday",
+      "Hideaway",
+      "Wag the Dog",
+      "Matinee",
+      "Crossing the Bridge",
+      "Fallen",
+      "Argo",
+      "Swing Shift",
+      "Housekeeping",
+      "Spread",
+      "O Brother, Where Art Thou?",
+      "The Big Lebowski",
+      "Leaving Normal",
+      "Monsters, Inc.",
+      "Gigantic",
+      "We're Back! A Dinosaur's Story",
+      "King Ralph",
+      "What Planet Are You From?",
+      "Auggie Rose",
+      "The Grave",
+      "Everybody's All-American",
+      "Gross Anatomy",
+      "Masked and Anonymous",
+      "Monsters University",
+      "True Stories",
+      "Threesome",
+      "Bringing Out the Dead",
+      "Walking and Talking"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv"
+    ],
+    "best_f1": 0.98989898989899,
+    "margin": 0.9737264831604455,
+    "train_index": 18068
+  },
+  {
+    "hop": 2,
+    "question": "what are the movies that have the same actor of [Happy New Year]",
+    "subject": "Happy New Year",
+    "answers": [
+      "The In-Laws",
+      "...All the Marbles",
+      "Chandni Chowk to China",
+      "Om Jai Jagadish",
+      "Chennai Express",
+      "Guru",
+      "Anzio",
+      "Roommates",
+      "Luv",
+      "Corky Romano",
+      "Lakeboat",
+      "Penelope",
+      "Castle Keep",
+      "Murder, Inc.",
+      "Griffin and Phoenix",
+      "Big Trouble",
+      "Main Prem Ki Diwani Hoon",
+      "Mikey and Nicky",
+      "The Cheap Detective",
+      "The Brink's Job",
+      "Bunty Aur Babli",
+      "Karthik Calling Karthik",
+      "The Great Race",
+      "Husbands",
+      "Yeh Jawaani Hai Deewani",
+      "Delhi-6",
+      "Drona",
+      "A Storm in Summer",
+      "Dhoom",
+      "Murder by Death"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv"
+    ],
+    "best_f1": 0.9836065573770492,
+    "margin": 0.9720858200498602,
+    "train_index": 64681
+  },
+  {
+    "hop": 2,
+    "question": "who wrote the movies acted by [Linden Ashby]",
+    "subject": "Linden Ashby",
+    "answers": [
+      "John Tobias",
+      "Kevin Droney",
+      "Ed Boon"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 49363
+  },
+  {
+    "hop": 2,
+    "question": "who wrote the movies acted by [Leopold Stokowski]",
+    "subject": "Leopold Stokowski",
+    "answers": [
+      "Charles Kenyon",
+      "Bruce Manning",
+      "James Mulhauser",
+      "Joe Grant",
+      "Dick Huemer",
+      "Hanns Kräly"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 103762
+  },
+  {
+    "hop": 2,
+    "question": "which person wrote the films acted by [Anthony Rapp]",
+    "subject": "Anthony Rapp",
+    "answers": [
+      "David Simkins"
+    ],
+    "relations": [
+      "starred_actors_inv",
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 77237
+  },
+  {
+    "hop": 2,
+    "question": "when did the films written by [John Fusco] release",
+    "subject": "John Fusco",
+    "answers": [
+      "2004",
+      "1942",
+      "1990",
+      "2008",
+      "2002",
+      "1996",
+      "1988",
+      "1992",
+      "1986"
+    ],
+    "relations": [
+      "written_by_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 44065
+  },
+  {
+    "hop": 2,
+    "question": "when did the films written by [Fred Myton] release",
+    "subject": "Fred Myton",
+    "answers": [
+      "1943"
+    ],
+    "relations": [
+      "written_by_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 405
+  },
+  {
+    "hop": 2,
+    "question": "when did the movies written by [Barry Reed] release",
+    "subject": "Barry Reed",
+    "answers": [
+      "1982",
+      "1946"
+    ],
+    "relations": [
+      "written_by_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 11058
+  },
+  {
+    "hop": 2,
+    "question": "when were the movies written by [John Travis] released",
+    "subject": "John Travis",
+    "answers": [
+      "2008"
+    ],
+    "relations": [
+      "written_by_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 76276
+  },
+  {
+    "hop": 2,
+    "question": "the films directed by [Dominic Polcino] were written by who",
+    "subject": "Dominic Polcino",
+    "answers": [
+      "Alec Sulkin"
+    ],
+    "relations": [
+      "directed_by_inv",
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 38087
+  },
+  {
+    "hop": 2,
+    "question": "which person wrote the films directed by [Chris Cunningham]",
+    "subject": "Chris Cunningham",
+    "answers": [
+      "Aphex Twin"
+    ],
+    "relations": [
+      "directed_by_inv",
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 48340
+  },
+  {
+    "hop": 2,
+    "question": "the films written by [David Dodge] were in which languages",
+    "subject": "David Dodge",
+    "answers": [
+      "French"
+    ],
+    "relations": [
+      "written_by_inv",
+      "in_language"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 42945
+  },
+  {
+    "hop": 2,
+    "question": "what are the films that have the same actor of [Freddy Got Fingered]",
+    "subject": "Freddy Got Fingered",
+    "answers": [
+      "Stealing Harvard",
+      "Bob the Butler"
+    ],
+    "relations": [
+      "directed_by",
+      "starred_actors_inv"
+    ],
+    "best_f1": 0.8,
+    "margin": 0.0,
+    "train_index": 86199
+  },
+  {
+    "hop": 2,
+    "question": "the screenwriter of [A Haunted House 2] also wrote which films",
+    "subject": "A Haunted House 2",
+    "answers": [
+      "Scary Movie",
+      "A Haunted House",
+      "Don't Be a Menace to South Central While Drinking Your Juice in the Hood",
+      "White Chicks",
+      "Scary Movie 3"
+    ],
+    "relations": [
+      "starred_actors",
+      "written_by_inv"
+    ],
+    "best_f1": 0.9090909090909091,
+    "margin": 0.0,
+    "train_index": 89280
+  },
+  {
+    "hop": 2,
+    "question": "the scriptwriter of [They Came Together] also wrote which films",
+    "subject": "They Came Together",
+    "answers": [
+      "Role Models",
+      "Wet Hot American Summer",
+      "The Baxter",
+      "The Ten",
+      "Wanderlust"
+    ],
+    "relations": [
+      "written_by",
+      "directed_by_inv"
+    ],
+    "best_f1": 0.9090909090909091,
+    "margin": 0.0,
+    "train_index": 85817
+  },
+  {
+    "hop": 3,
+    "question": "what are the primary languages in the films starred by actors in [Naked in New York]",
+    "subject": "Naked in New York",
+    "answers": [
+      "Chinese"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "in_language"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.9534883720930233,
+    "train_index": 1364
+  },
+  {
+    "hop": 3,
+    "question": "what are the languages spoken in the movies starred by [Albatross] actors",
+    "subject": "Albatross",
+    "answers": [
+      "German"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "in_language"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.9375,
+    "train_index": 12903
+  },
+  {
+    "hop": 3,
+    "question": "what are the languages spoken in the films starred by [Bettie Page Reveals All] actors",
+    "subject": "Bettie Page Reveals All",
+    "answers": [
+      "French"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "in_language"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.9130434782608696,
+    "train_index": 74919
+  },
+  {
+    "hop": 3,
+    "question": "what are the languages spoken in the movies starred by [Baggage Claim] actors",
+    "subject": "Baggage Claim",
+    "answers": [
+      "German",
+      "Italian"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "in_language"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.875,
+    "train_index": 12152
+  },
+  {
+    "hop": 3,
+    "question": "what are the languages spoken in the movies starred by [Rogue Trader] actors",
+    "subject": "Rogue Trader",
+    "answers": [
+      "English",
+      "Danish"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "in_language"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.8333333333333334,
+    "train_index": 104218
+  },
+  {
+    "hop": 3,
+    "question": "what genres do the movies that share directors with [The First Texan] fall under",
+    "subject": "The First Texan",
+    "answers": [
+      "Adventure"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.8,
+    "train_index": 84570
+  },
+  {
+    "hop": 3,
+    "question": "what types are the movies directed by the director of [The Flight of Dragons]",
+    "subject": "The Flight of Dragons",
+    "answers": [
+      "Fantasy"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.7777777777777778,
+    "train_index": 93761
+  },
+  {
+    "hop": 3,
+    "question": "the movies that share directors with the movie [La Cucaracha] were in which genres",
+    "subject": "La Cucaracha",
+    "answers": [
+      "Comedy"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.7777777777777778,
+    "train_index": 97086
+  },
+  {
+    "hop": 3,
+    "question": "what genres are the films directed by the [Genghis Khan] director",
+    "subject": "Genghis Khan",
+    "answers": [
+      "Animation",
+      "Musical",
+      "Western",
+      "Adventure",
+      "Comedy"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.5555555555555556,
+    "train_index": 48964
+  },
+  {
+    "hop": 3,
+    "question": "the films that share directors with the film [One Night of Love] were in which genres",
+    "subject": "One Night of Love",
+    "answers": [
+      "Romance",
+      "Comedy"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "has_genre"
+    ],
+    "best_f1": 0.8,
+    "margin": 0.5333333333333334,
+    "train_index": 88014
+  },
+  {
+    "hop": 3,
+    "question": "what genres do the films that share directors with [Along Came a Spider] fall under",
+    "subject": "Along Came a Spider",
+    "answers": [
+      "Thriller",
+      "Crime",
+      "Drama",
+      "Action"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.5294117647058824,
+    "train_index": 76536
+  },
+  {
+    "hop": 3,
+    "question": "the movies that share directors with the movie [The Wreck of the Mary Deare] were in which genres",
+    "subject": "The Wreck of the Mary Deare",
+    "answers": [
+      "War",
+      "Horror",
+      "Drama",
+      "Thriller",
+      "Action"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.5238095238095238,
+    "train_index": 78838
+  },
+  {
+    "hop": 3,
+    "question": "what types are the movies directed by the director of [A Man Called Horse]",
+    "subject": "A Man Called Horse",
+    "answers": [
+      "Thriller",
+      "Western",
+      "Comedy"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.5,
+    "train_index": 104059
+  },
+  {
+    "hop": 3,
+    "question": "who are the directors that the actors in their movies also appear in the movie [Allotment Wives]",
+    "subject": "Allotment Wives",
+    "answers": [
+      "Ernst Lubitsch",
+      "Lloyd Bacon",
+      "William Dieterle",
+      "George Cukor",
+      "Joe May",
+      "Tay Garnett",
+      "Lionel Barrymore",
+      "William C. de Mille"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.935483870967742,
+    "train_index": 51791
+  },
+  {
+    "hop": 3,
+    "question": "who is listed as director of the movies starred by [The Frozen Dead] actors",
+    "subject": "The Frozen Dead",
+    "answers": [
+      "Henry King",
+      "Archie Mayo",
+      "William Wyler",
+      "Irving Cummings",
+      "H. Bruce Humberstone",
+      "Hall Bartlett",
+      "Henry Hathaway",
+      "William A. Wellman",
+      "Peter Hyams",
+      "Lewis Milestone",
+      "Ken Annakin",
+      "Fritz Lang",
+      "Joseph Pevney",
+      "Mark Robson",
+      "Otto Preminger",
+      "Walter Lang"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "directed_by"
+    ],
+    "best_f1": 0.9696969696969697,
+    "margin": 0.8787878787878788,
+    "train_index": 67112
+  },
+  {
+    "hop": 3,
+    "question": "which person directed the films acted by the actors in [Party Girl]",
+    "subject": "Party Girl",
+    "answers": [
+      "Rupert Glasson",
+      "Robert Z. Leonard",
+      "George Marshall",
+      "Jill Sprecher",
+      "Zack Bernbaum",
+      "Edward Dmytryk",
+      "Anthony Mann",
+      "Harmon Jones",
+      "Clarence Brown",
+      "William Wyler",
+      "Vincente Minnelli",
+      "Elia Kazan",
+      "Gregor Nicholas",
+      "Mitchell Lichtenstein",
+      "William Castle",
+      "Gene Kelly",
+      "W.S. Van Dyke",
+      "Douglas Camfield",
+      "Gordon Douglas",
+      "Curtis Bernhardt",
+      "Volker Schlöndorff",
+      "Alex Segal",
+      "Hal Hartley",
+      "Michael Winner",
+      "James Whale",
+      "George Cukor",
+      "William A. Wellman",
+      "Roy Del Ruth",
+      "Norman Taurog",
+      "Mervyn LeRoy",
+      "Brian Skeet",
+      "David Miller",
+      "Roy Rowland",
+      "John Ford",
+      "Stanley Donen",
+      "Don Siegel",
+      "John Berry",
+      "Richard Thorpe",
+      "Rouben Mamoulian",
+      "Henry Hathaway",
+      "Frank Borzage",
+      "William Friedkin"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "directed_by"
+    ],
+    "best_f1": 0.9767441860465116,
+    "margin": 0.874180083482409,
+    "train_index": 84995
+  },
+  {
+    "hop": 3,
+    "question": "who directed movies that share actors with the movie [Dirty Dingus Magee]",
+    "subject": "Dirty Dingus Magee",
+    "answers": [
+      "Jeff Lieberman",
+      "Thierry Notz",
+      "Paul Wendkos",
+      "Charles Vidor",
+      "Richard A. Colla",
+      "John Hough",
+      "Charles Walters",
+      "Robert Aldrich",
+      "Edward Dmytryk",
+      "Brian G. Hutton",
+      "Otto Preminger",
+      "Alvin Rakoff",
+      "Walter Lang",
+      "Vincente Minnelli",
+      "George Sidney",
+      "Andrew V. McLaglen",
+      "John Frankenheimer",
+      "Busby Berkeley",
+      "Gene Kelly",
+      "Frank Capra",
+      "Charles Jarrott",
+      "Stuart Rosenberg",
+      "Gordon Douglas",
+      "Lewis Allen",
+      "Bud Yorkin",
+      "Irving Cummings",
+      "Michael Cimino",
+      "Lewis Milestone",
+      "Burt Kennedy",
+      "Jack Donohue",
+      "Mervyn LeRoy",
+      "Stanley Donen",
+      "Joseph L. Mankiewicz",
+      "Stanley Kramer",
+      "Mark Robson"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.8562874251497006,
+    "train_index": 73249
+  },
+  {
+    "hop": 3,
+    "question": "who are the directors that the actors in their films also appear in the film [Summer Holiday]",
+    "subject": "Summer Holiday",
+    "answers": [
+      "William Dieterle",
+      "Arna Selznick",
+      "Victor Fleming",
+      "Shawn Levy",
+      "Charles Walters",
+      "Jack Conway",
+      "Anthony Mann",
+      "Michael Curtiz",
+      "René Clair",
+      "Don Chaffey",
+      "Gregory La Cava",
+      "Charles Brabin",
+      "Martin Campbell",
+      "Jean Renoir",
+      "Clarence Brown",
+      "William Wyler",
+      "Vincente Minnelli",
+      "Alfred E. Green",
+      "George B. Seitz",
+      "Richard Rich",
+      "William J. Cowen",
+      "Busby Berkeley",
+      "Gene Kelly",
+      "Frank Capra",
+      "Josef von Sternberg",
+      "Richard Boleslawski",
+      "George Fitzmaurice",
+      "Ted Berman",
+      "William A. Wellman",
+      "Lewis Milestone",
+      "Dorothy Arzner",
+      "Carroll Ballard",
+      "Roy Del Ruth",
+      "Jack Donohue",
+      "Sam Wood",
+      "Norman Taurog",
+      "Robert Siodmak",
+      "Howard Hughes",
+      "Ernst Lubitsch",
+      "Joseph L. Mankiewicz",
+      "Howard Hawks",
+      "Tay Garnett",
+      "Ralph Nelson",
+      "Mark Robson",
+      "John Huston"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "directed_by"
+    ],
+    "best_f1": 0.989010989010989,
+    "margin": 0.8373522212384772,
+    "train_index": 12778
+  },
+  {
+    "hop": 3,
+    "question": "who is listed as director of the films starred by [Night People] actors",
+    "subject": "Night People",
+    "answers": [
+      "Alfred Hitchcock",
+      "Lloyd Bacon",
+      "Jerry London",
+      "Norman Jewison",
+      "Ted Kotcheff",
+      "Raoul Walsh",
+      "King Vidor",
+      "Edward Dmytryk",
+      "Martin Scorsese",
+      "Clarence Brown",
+      "William Wyler",
+      "Vincente Minnelli",
+      "Elia Kazan",
+      "Simon Wincer",
+      "Fred Zinnemann",
+      "Federico Fellini",
+      "Robert Parrish",
+      "John Frankenheimer",
+      "John M. Stahl",
+      "Phil Karlson",
+      "Franklin J. Schaffner",
+      "Rachid Bouchareb",
+      "John Sturges",
+      "Henry King",
+      "Steven Zaillian",
+      "Joseph Sargent",
+      "John Moore",
+      "George Cukor",
+      "Mike Newell",
+      "Russell Mulcahy",
+      "Luis Puenzo",
+      "Lewis Milestone",
+      "Richard Fleischer",
+      "Luis Mandoki",
+      "David Miller",
+      "Robert Siodmak",
+      "David O. Selznick",
+      "Russell Rouse",
+      "Robert Rossen",
+      "Stanley Donen",
+      "Robert Mulligan",
+      "Robert Guédiguian",
+      "Stanley Kramer",
+      "Tay Garnett",
+      "Richard Donner",
+      "John Huston",
+      "J. Lee Thompson"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "directed_by"
+    ],
+    "best_f1": 0.9894736842105263,
+    "margin": 0.8356275303643724,
+    "train_index": 22536
+  },
+  {
+    "hop": 3,
+    "question": "which person directed the films acted by the actors in [Running on Karma]",
+    "subject": "Running on Karma",
+    "answers": [
+      "Ann Hui",
+      "Peter Chan",
+      "George Cukor",
+      "Johnnie To",
+      "Alan Mak",
+      "Nancy Meyers",
+      "Taylor Wong"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.8333333333333334,
+    "train_index": 99356
+  },
+  {
+    "hop": 3,
+    "question": "what are the languages spoken in the films directed by the [Agent Cody Banks] director",
+    "subject": "Agent Cody Banks",
+    "answers": [
+      "Chinese"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "in_language"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.8666666666666667,
+    "train_index": 22561
+  },
+  {
+    "hop": 3,
+    "question": "what languages are the films that share directors with [Skokie] in",
+    "subject": "Skokie",
+    "answers": [
+      "English"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "in_language"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.8333333333333334,
+    "train_index": 30037
+  },
+  {
+    "hop": 3,
+    "question": "the films that share directors with the film [Eyewitness] were in which languages",
+    "subject": "Eyewitness",
+    "answers": [
+      "English",
+      "Icelandic"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "in_language"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.8333333333333334,
+    "train_index": 39000
+  },
+  {
+    "hop": 3,
+    "question": "what languages are the movies that share directors with [Mackenna's Gold] in",
+    "subject": "Mackenna's Gold",
+    "answers": [
+      "German"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "in_language"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.6666666666666667,
+    "train_index": 65215
+  },
+  {
+    "hop": 3,
+    "question": "who acted in the movies directed by the director of [Operation Crossbow]",
+    "subject": "Operation Crossbow",
+    "answers": [
+      "Will Sampson",
+      "James Cagney",
+      "George Hamilton",
+      "Charlton Heston",
+      "Charlotte Rampling",
+      "Deborah Kerr",
+      "Roscoe Lee Browne",
+      "Michael York",
+      "Richard Jordan",
+      "Gary Cooper",
+      "Richard Harris",
+      "Dana Wynter",
+      "Steven Bauer",
+      "Don Murray",
+      "Jenny Agutter",
+      "Alec Guinness",
+      "Cheryl Ladd",
+      "Robert Joy",
+      "Natalie Wood",
+      "Robert Wagner",
+      "Glynis Johns",
+      "Senta Berger",
+      "George Segal",
+      "Edmond O'Brien",
+      "Max von Sydow",
+      "Susan Kohner",
+      "Jan Sterling",
+      "Daniel J. Travanti",
+      "Kris Kristofferson",
+      "Michael Redgrave",
+      "Roy Dupuis"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.9572649572649573,
+    "train_index": 105993
+  },
+  {
+    "hop": 3,
+    "question": "who starred movies for the director of [Sleeping with the Enemy]",
+    "subject": "Sleeping with the Enemy",
+    "answers": [
+      "Elijah Wood",
+      "James Woods",
+      "Macaulay Culkin",
+      "Michelle Monaghan",
+      "Sela Ward",
+      "Julianne Moore",
+      "Joaquin Phoenix",
+      "Vince Vaughn",
+      "Penn Badgley",
+      "Terry O'Quinn",
+      "Yuji Okumoto",
+      "Michael Keaton",
+      "Margaret Colin",
+      "Anne Heche",
+      "Dylan Walsh"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "starred_actors"
+    ],
+    "best_f1": 0.967741935483871,
+    "margin": 0.9448061556673573,
+    "train_index": 103147
+  },
+  {
+    "hop": 3,
+    "question": "who acted in the movies directed by the director of [Kiss Me Goodbye]",
+    "subject": "Kiss Me Goodbye",
+    "answers": [
+      "Richard Gere",
+      "Anthony Perkins",
+      "Ruth Gordon",
+      "Gary Grimes",
+      "Lee Remick",
+      "Alan Alda",
+      "Steve McQueen",
+      "Tony Curtis",
+      "Neil Patrick Harris",
+      "Edie Adams",
+      "Rock Hudson",
+      "Gregory Peck",
+      "Eileen Heckart",
+      "Gina Lollobrigida",
+      "Uta Hagen",
+      "Paul Sorvino",
+      "Jennifer O'Neill",
+      "Reese Witherspoon",
+      "Natalie Wood",
+      "Herschel Bernardi",
+      "Christopher Plummer",
+      "Patrick Bedford",
+      "Karl Malden",
+      "Oliver Conant",
+      "Jerry Houser",
+      "Robert Redford",
+      "Debbie Reynolds",
+      "Sandra Dee",
+      "Tony Lo Bianco",
+      "Diana Muldaur",
+      "Sandy Dennis",
+      "Bobby Darin",
+      "Ellen Burstyn",
+      "Martin Udvarnoky"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "starred_actors"
+    ],
+    "best_f1": 0.9577464788732394,
+    "margin": 0.9335407300078838,
+    "train_index": 110664
+  },
+  {
+    "hop": 3,
+    "question": "who starred films for the director of [Texas Across the River]",
+    "subject": "Texas Across the River",
+    "answers": [
+      "Glenn Ford",
+      "Gene Tierney",
+      "Gérard Depardieu",
+      "Thelma Ritter",
+      "Anne Brochet",
+      "Rock Hudson",
+      "Lana Turner",
+      "Kim Novak",
+      "Mala Powers",
+      "Howard Duff",
+      "William Prince",
+      "Anthony Quinn",
+      "José Ferrer",
+      "Ethel Barrymore",
+      "James Garner",
+      "Doris Day",
+      "Tony Randall"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "starred_actors"
+    ],
+    "best_f1": 0.9444444444444444,
+    "margin": 0.9126984126984127,
+    "train_index": 106302
+  },
+  {
+    "hop": 3,
+    "question": "who acted in the films directed by the director of [Siam Sunset]",
+    "subject": "Siam Sunset",
+    "answers": [
+      "Erika Christensen",
+      "Famke Janssen",
+      "Jesse Bradford",
+      "Dakota Fanning",
+      "Robert De Niro",
+      "Sophie Traub",
+      "Jon Foster",
+      "Laura Dern",
+      "Russell Crowe",
+      "Shiri Appleby"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "starred_actors"
+    ],
+    "best_f1": 0.9090909090909091,
+    "margin": 0.8926705478429616,
+    "train_index": 10140
+  },
+  {
+    "hop": 3,
+    "question": "the films directed by the director of [The General Died at Dawn] starred who",
+    "subject": "The General Died at Dawn",
+    "answers": [
+      "John Wray",
+      "George Peppard",
+      "Lew Ayres",
+      "Mary Brian",
+      "Louis Wolheim",
+      "Lon Chaney Jr.",
+      "Arnold Lucy",
+      "Edward Everett Horton",
+      "Ray Walston",
+      "Robert Ryan",
+      "Anne Baxter",
+      "Clark Gable",
+      "John Malkovich",
+      "Ernest Borgnine",
+      "Dean Martin",
+      "Errol Flynn",
+      "Walter Brennan",
+      "Walter Huston",
+      "Betty Field",
+      "Jack Palance",
+      "Charles Boyer",
+      "Kirk Douglas",
+      "Gregory Peck",
+      "Gary Sinise",
+      "William Boyd",
+      "Richard Thomas",
+      "Walter Matthau",
+      "Pat O'Brien",
+      "Burgess Meredith",
+      "Frank Sinatra",
+      "Mary Astor",
+      "Richard Widmark",
+      "Peter Lawford",
+      "Mel Gibson",
+      "Van Heflin",
+      "Lizabeth Scott",
+      "Casey Siemaszko",
+      "Rip Torn",
+      "Adolphe Menjou",
+      "Robert Wagner",
+      "Dana Andrews",
+      "Robert Mitchum",
+      "Charles Bickford",
+      "Ingrid Bergman",
+      "Bojana Novakovic",
+      "Jack Lemmon",
+      "Ann Sheridan",
+      "Barbara Stanwyck",
+      "Harry Guardino",
+      "Charles Laughton",
+      "George Tyne",
+      "Trevor Howard",
+      "John Ireland",
+      "Richard Conte",
+      "Marlon Brando",
+      "Thomas Meighan",
+      "Marie Prevost"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "starred_actors"
+    ],
+    "best_f1": 0.9661016949152542,
+    "margin": 0.8661016949152542,
+    "train_index": 40837
+  },
+  {
+    "hop": 3,
+    "question": "the movies directed by the director of [Falling in Love] starred who",
+    "subject": "Falling in Love",
+    "answers": [
+      "Patricia Neal",
+      "Jennifer Jason Leigh",
+      "Robert Duvall",
+      "Michelle Pfeiffer",
+      "Jonathan Jackson",
+      "Robert De Niro",
+      "Gary Busey",
+      "Martin Sheen",
+      "Theresa Russell",
+      "Dustin Hoffman",
+      "Whoopi Goldberg",
+      "Harry Dean Stanton",
+      "Jack Albertson",
+      "Mare Winningham",
+      "Treat Williams"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "starred_actors"
+    ],
+    "best_f1": 0.967741935483871,
+    "margin": 0.842741935483871,
+    "train_index": 97616
+  },
+  {
+    "hop": 3,
+    "question": "what are the genres of the movies whose actors also appear in [A Lizard in a Woman's Skin]",
+    "subject": "A Lizard in a Woman's Skin",
+    "answers": [
+      "Crime",
+      "Drama"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.7777777777777778,
+    "train_index": 44878
+  },
+  {
+    "hop": 3,
+    "question": "the films that share actors with the film [The Disappeared] were in which genres",
+    "subject": "The Disappeared",
+    "answers": [
+      "Thriller",
+      "Fantasy",
+      "Horror",
+      "Comedy"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.6799999999999999,
+    "train_index": 41057
+  },
+  {
+    "hop": 3,
+    "question": "what types are the movies starred by actors in [Rashomon]",
+    "subject": "Rashomon",
+    "answers": [
+      "Horror",
+      "Drama"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.6666666666666667,
+    "train_index": 46789
+  },
+  {
+    "hop": 3,
+    "question": "the films that share actors with the film [Free Samples] were in which genres",
+    "subject": "Free Samples",
+    "answers": [
+      "Comedy",
+      "Mystery",
+      "Drama",
+      "Thriller",
+      "Action"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.6153846153846154,
+    "train_index": 112839
+  },
+  {
+    "hop": 3,
+    "question": "what genres are the movies starred by [Ambush] actors",
+    "subject": "Ambush",
+    "answers": [
+      "Thriller",
+      "Musical"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "has_genre"
+    ],
+    "best_f1": 0.8,
+    "margin": 0.6000000000000001,
+    "train_index": 85667
+  },
+  {
+    "hop": 3,
+    "question": "when did the movies release whose writers also wrote [The Dogs of War]",
+    "subject": "The Dogs of War",
+    "answers": [
+      "2005",
+      "1987",
+      "1973",
+      "1974",
+      "2006"
+    ],
+    "relations": [
+      "written_by",
+      "written_by_inv",
+      "release_year"
+    ],
+    "best_f1": 0.9090909090909091,
+    "margin": 0.7376623376623377,
+    "train_index": 109801
+  },
+  {
+    "hop": 3,
+    "question": "what were the release years of the movies that share screenwriters with the movie [Outrageous Fortune]",
+    "subject": "Outrageous Fortune",
+    "answers": [
+      "2007",
+      "1988",
+      "2000",
+      "1972"
+    ],
+    "relations": [
+      "written_by",
+      "written_by_inv",
+      "release_year"
+    ],
+    "best_f1": 0.8888888888888888,
+    "margin": 0.7288888888888888,
+    "train_index": 61397
+  },
+  {
+    "hop": 3,
+    "question": "which person wrote the movies directed by the director of [Until Death]",
+    "subject": "Until Death",
+    "answers": [
+      "Jayson Rothwell"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 111526
+  },
+  {
+    "hop": 3,
+    "question": "the movies that share directors with the movie [Atlantis, the Lost Continent] are written by who",
+    "subject": "Atlantis, the Lost Continent",
+    "answers": [
+      "H.G. Wells",
+      "Charles Beaumont",
+      "David Duncan",
+      "Charles G. Finney"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 100228
+  },
+  {
+    "hop": 3,
+    "question": "which person wrote the movies directed by the director of [The Right Kind of Wrong]",
+    "subject": "The Right Kind of Wrong",
+    "answers": [
+      "Robert Rodat",
+      "Don Roos"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.9990574929311969,
+    "train_index": 52158
+  },
+  {
+    "hop": 3,
+    "question": "who wrote films that share directors with the film [Swordfish]",
+    "subject": "Swordfish",
+    "answers": [
+      "Greg Rucka",
+      "Bragi F. Schut",
+      "Steve Lieber"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.9948253557567918,
+    "train_index": 49623
+  },
+  {
+    "hop": 3,
+    "question": "who wrote films that share directors with the film [Showtime]",
+    "subject": "Showtime",
+    "answers": [
+      "Alfred Gough",
+      "Miles Millar"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.956989247311828,
+    "train_index": 64105
+  },
+  {
+    "hop": 3,
+    "question": "who is listed as screenwriter of the movies directed by the [I Dream Too Much] director",
+    "subject": "I Dream Too Much",
+    "answers": [
+      "Henri La Barthe",
+      "Anthony Hope",
+      "Oliver H.P. Garrett",
+      "Dick Clement",
+      "Noel Langley",
+      "Lester Cohen",
+      "John L. Balderston",
+      "Bartlett Cormack",
+      "Sidney Biddell",
+      "Renée Taylor",
+      "Ian La Frenais",
+      "Margaret Landon",
+      "Donald Ogden Stewart",
+      "Joseph Bologna",
+      "Grover Jones",
+      "Wells Root",
+      "Bernard C. Schoenfeld",
+      "W. Somerset Maugham",
+      "David O. Selznick",
+      "Robert E. Sherwood",
+      "Margaret Buell Wilder",
+      "Virginia Kellogg",
+      "Gerald Drayson Adams",
+      "John Howard Lawson",
+      "Tom Miranda",
+      "Steve Fisher"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.9420289855072463,
+    "train_index": 39034
+  },
+  {
+    "hop": 3,
+    "question": "what were the release years of the movies that share directors with the movie [The Brasher Doubloon]",
+    "subject": "The Brasher Doubloon",
+    "answers": [
+      "1945",
+      "1944",
+      "1967",
+      "1927",
+      "2009",
+      "1955"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "release_year"
+    ],
+    "best_f1": 0.9230769230769231,
+    "margin": 0.7692307692307693,
+    "train_index": 46753
+  },
+  {
+    "hop": 3,
+    "question": "what were the release dates of films directed by the director of [Crooked Arrows]",
+    "subject": "Crooked Arrows",
+    "answers": [
+      "1987",
+      "1991",
+      "1978",
+      "1996"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "release_year"
+    ],
+    "best_f1": 0.8888888888888888,
+    "margin": 0.7555555555555555,
+    "train_index": 13526
+  },
+  {
+    "hop": 3,
+    "question": "what were the release years of the movies that share directors with the movie [Hunky Dory]",
+    "subject": "Hunky Dory",
+    "answers": [
+      "2004",
+      "1993",
+      "2002",
+      "2006",
+      "1998"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "release_year"
+    ],
+    "best_f1": 0.9090909090909091,
+    "margin": 0.7272727272727273,
+    "train_index": 63327
+  },
+  {
+    "hop": 3,
+    "question": "when did the movies release whose directors also directed [Doctors' Wives]",
+    "subject": "Doctors' Wives",
+    "answers": [
+      "1950",
+      "1978",
+      "1996"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "release_year"
+    ],
+    "best_f1": 0.8571428571428571,
+    "margin": 0.7207792207792207,
+    "train_index": 67359
+  },
+  {
+    "hop": 3,
+    "question": "the films that share directors with the film [A Home of Our Own] were released in which years",
+    "subject": "A Home of Our Own",
+    "answers": [
+      "1990",
+      "1993",
+      "1987",
+      "1980",
+      "1982",
+      "2006"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.7,
+    "train_index": 53509
+  },
+  {
+    "hop": 3,
+    "question": "when did the movies release whose directors also directed [The Doctor]",
+    "subject": "The Doctor",
+    "answers": [
+      "1986",
+      "1993",
+      "1998"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "release_year"
+    ],
+    "best_f1": 0.8571428571428571,
+    "margin": 0.6971428571428571,
+    "train_index": 13726
+  },
+  {
+    "hop": 3,
+    "question": "when did the movies release whose actors also appear in the movie [China O'Brien]",
+    "subject": "China O'Brien",
+    "answers": [
+      "1987"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 25379
+  },
+  {
+    "hop": 3,
+    "question": "when did the films starred by [Tension at Table Rock] actors release",
+    "subject": "Tension at Table Rock",
+    "answers": [
+      "2001",
+      "1949",
+      "1957",
+      "1956",
+      "1960",
+      "1961",
+      "1969",
+      "1955",
+      "1959",
+      "1962"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.7872340425531915,
+    "train_index": 80157
+  },
+  {
+    "hop": 3,
+    "question": "what were the release dates of films starred by actors in [Mantrap]",
+    "subject": "Mantrap",
+    "answers": [
+      "1932",
+      "1927",
+      "1935",
+      "1925",
+      "1966"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "release_year"
+    ],
+    "best_f1": 0.9090909090909091,
+    "margin": 0.7552447552447552,
+    "train_index": 19156
+  },
+  {
+    "hop": 3,
+    "question": "what were the release years of the movies that share actors with the movie [Emmanuel's Gift]",
+    "subject": "Emmanuel's Gift",
+    "answers": [
+      "1985",
+      "1998"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "release_year"
+    ],
+    "best_f1": 0.8,
+    "margin": 0.7384615384615385,
+    "train_index": 11998
+  },
+  {
+    "hop": 3,
+    "question": "when did the movies starred by [The Scorpion King] actors release",
+    "subject": "The Scorpion King",
+    "answers": [
+      "2001",
+      "2000",
+      "2009",
+      "2013",
+      "1999",
+      "2003",
+      "1968"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "release_year"
+    ],
+    "best_f1": 0.9333333333333333,
+    "margin": 0.7333333333333334,
+    "train_index": 244
+  },
+  {
+    "hop": 3,
+    "question": "when did the movies starred by [The Black Stallion Returns] actors release",
+    "subject": "The Black Stallion Returns",
+    "answers": [
+      "1995",
+      "1984",
+      "1993",
+      "2002",
+      "1991",
+      "1988",
+      "1992",
+      "1979",
+      "1985"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "release_year"
+    ],
+    "best_f1": 0.9473684210526315,
+    "margin": 0.7330827067669172,
+    "train_index": 106647
+  },
+  {
+    "hop": 3,
+    "question": "who directed films for the writer of [Up]",
+    "subject": "Up",
+    "answers": [
+      "David Silverman",
+      "Pete Docter",
+      "John Lasseter",
+      "Lee Unkrich"
+    ],
+    "relations": [
+      "directed_by",
+      "written_by_inv",
+      "directed_by"
+    ],
+    "best_f1": 0.8888888888888888,
+    "margin": 0.0,
+    "train_index": 2687
+  },
+  {
+    "hop": 3,
+    "question": "who are the screenwriters that the actors in their movies also appear in the movie [First Kid]",
+    "subject": "First Kid",
+    "answers": [
+      "Randy Kornfield"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.9942528735632183,
+    "train_index": 61726
+  },
+  {
+    "hop": 3,
+    "question": "who wrote movies that share actors with the movie [Harum Scarum]",
+    "subject": "Harum Scarum",
+    "answers": [
+      "Anthony Lawrence",
+      "Guy Trosper",
+      "Herbert Baker",
+      "Eric Bercovici",
+      "Clifford Odets",
+      "Day Keene",
+      "Arthur Browne Jr.",
+      "Terrence McNally",
+      "Clair Huffaker",
+      "Richard Morris",
+      "Nedrick Young",
+      "Hal Kanter",
+      "Harold Robbins",
+      "Allan Weiss",
+      "James Lee",
+      "S.S. Schweitzer"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.9310344827586207,
+    "train_index": 92539
+  },
+  {
+    "hop": 3,
+    "question": "which person wrote the movies starred by the actors in [Jewel Robbery]",
+    "subject": "Jewel Robbery",
+    "answers": [
+      "Albert Hackett",
+      "Max Trell",
+      "Sidney Howard",
+      "Bessie Breuer",
+      "Frederick Lonsdale",
+      "Michael Arlen",
+      "Morrie Ryskind",
+      "Everett Freeman",
+      "Walter Reisch",
+      "Dashiell Hammett",
+      "Ferenc Molnár",
+      "Eric Hatch",
+      "Peter Berneis",
+      "Joshua Logan",
+      "Maurine Dallas Watkins",
+      "John F. Goodrich",
+      "Arthur Caesar",
+      "Wallace Sullivan",
+      "Josef von Sternberg",
+      "Jo Swerling",
+      "George Oppenheimer",
+      "Howard Emmett Rogers",
+      "John Fusco",
+      "Clarence Day",
+      "Jacques Théry",
+      "Herman J. Mankiewicz",
+      "Frances Goodrich",
+      "Shonda Rhimes",
+      "Thomas Heggen",
+      "William Bowers",
+      "Edward Poor Montgomery"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "written_by"
+    ],
+    "best_f1": 0.96875,
+    "margin": 0.8997844827586207,
+    "train_index": 85519
+  },
+  {
+    "hop": 3,
+    "question": "who are the writers that the actors in their films also appear in the film [This Could Be the Night]",
+    "subject": "This Could Be the Night",
+    "answers": [
+      "Damon Runyon",
+      "William Murray",
+      "Ruth Gordon",
+      "Ross Macdonald",
+      "John Paxton",
+      "Cecil McGivern",
+      "Robert Bassing",
+      "Daniel Taradash",
+      "Hugh Williams",
+      "Michael V. Gazzo",
+      "Marvin H. Albert",
+      "Howard Teichmann",
+      "Dale Wasserman",
+      "Margaret Irwin",
+      "George Seaton",
+      "Mika Waltari",
+      "Abe Burrows",
+      "Jan Lustig",
+      "Richard Brooks",
+      "Casey Robinson",
+      "Margaret Vyner",
+      "Jo Swerling",
+      "Robert Kaufman",
+      "Annemarie Selinko",
+      "Arnold Schulman",
+      "Eileen Bassing",
+      "Norman Lear",
+      "Sinclair Lewis",
+      "Kay Walsh",
+      "Ronald Neame",
+      "George S. Kaufman",
+      "Arthur Wimperis",
+      "John H. Secondari",
+      "Howard Fast",
+      "Donald Hamilton",
+      "Evan Hunter",
+      "David Lean",
+      "Albert Maltz",
+      "Charles Dickens",
+      "Carl Foreman",
+      "James Agee",
+      "Joel Sayre",
+      "Richard Conlin",
+      "David Nicholls",
+      "Tom Mankiewicz",
+      "Edith R. Sommer",
+      "Alfred Hayes",
+      "Dalton Trumbo",
+      "William Roberts",
+      "Clifford Odets",
+      "Tad Mosel",
+      "Joseph L. Mankiewicz",
+      "Lloyd C. Douglas",
+      "William Faulkner",
+      "Larry Forrester",
+      "Gina Kaus",
+      "Philip Dunne",
+      "Vittorio Nino Novarese",
+      "Irving Ravetch",
+      "John Gilling"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "written_by"
+    ],
+    "best_f1": 0.9917355371900827,
+    "margin": 0.8853525584666784,
+    "train_index": 8389
+  },
+  {
+    "hop": 3,
+    "question": "who are the screenwriters that the actors in their movies also appear in the movie [The Courtship of Eddie's Father]",
+    "subject": "The Courtship of Eddie's Father",
+    "answers": [
+      "Damon Runyon",
+      "Marjorie Lawrence",
+      "Gordon Gordon",
+      "Paul Wellman",
+      "Frank Harris",
+      "Edna Ferber",
+      "Barry Storm",
+      "Sonya Levien",
+      "Jack Schaefer",
+      "Delmer Daves",
+      "Ernest K. Gann",
+      "Thomas McCarthy",
+      "William Brinkley",
+      "Donald Hamilton",
+      "Donald S. Sanford",
+      "Robert Riskin",
+      "Howard Estabrook",
+      "Harry Tugend",
+      "William Ludwig",
+      "Max Brand",
+      "Sydney Boehm",
+      "William P. McGivern",
+      "Prosper Mérimée",
+      "Tad Mosel",
+      "Mildred Gordon",
+      "Ovidio G. Assonitis",
+      "Hal Kanter",
+      "Giulio Paradisi",
+      "Don Mankiewicz"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "written_by"
+    ],
+    "best_f1": 0.9830508474576272,
+    "margin": 0.8698433002878159,
+    "train_index": 16808
+  },
+  {
+    "hop": 3,
+    "question": "who is listed as screenwriter of the movies starred by [The Karate Kid, Part III] actors",
+    "subject": "The Karate Kid, Part III",
+    "answers": [
+      "Dale Launer",
+      "Shonda Rhimes",
+      "John Fusco",
+      "S.E. Hinton",
+      "Robert Mark Kamen"
+    ],
+    "relations": [
+      "starred_actors",
+      "starred_actors_inv",
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.8666666666666667,
+    "train_index": 100574
+  },
+  {
+    "hop": 3,
+    "question": "what were the release dates of films directed by the director of [Breakin']",
+    "subject": "Breakin'",
+    "answers": [
+      "1990"
+    ],
+    "relations": [
+      "directed_by",
+      "written_by_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.33333333333333337,
+    "train_index": 15879
+  },
+  {
+    "hop": 3,
+    "question": "when did the films release whose directors also directed [Gothika]",
+    "subject": "Gothika",
+    "answers": [
+      "2008",
+      "1995",
+      "2011",
+      "2000"
+    ],
+    "relations": [
+      "directed_by",
+      "written_by_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.11111111111111116,
+    "train_index": 24776
+  },
+  {
+    "hop": 3,
+    "question": "who wrote films that share directors with the film [The Woman in Red]",
+    "subject": "The Woman in Red",
+    "answers": [
+      "Gene Wilder"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.33333333333333337,
+    "train_index": 101481
+  },
+  {
+    "hop": 3,
+    "question": "who directed films for the writer of [Life Is Beautiful]",
+    "subject": "Life Is Beautiful",
+    "answers": [
+      "Norman Ferguson",
+      "Roberto Benigni",
+      "Jack Kinney",
+      "Bill Roberts",
+      "Ben Sharpsteen",
+      "Roland West",
+      "T. Hee",
+      "Wilfred Jackson",
+      "Hamilton Luske"
+    ],
+    "relations": [
+      "directed_by",
+      "directed_by_inv",
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.0,
+    "train_index": 29304
+  },
+  {
+    "hop": 3,
+    "question": "what types are the movies written by the screenwriter of [The Left Hand of God]",
+    "subject": "The Left Hand of God",
+    "answers": [
+      "Drama"
+    ],
+    "relations": [
+      "written_by",
+      "written_by_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.75,
+    "train_index": 1963
+  },
+  {
+    "hop": 3,
+    "question": "what genres do the movies that share screenwriters with [The Great Escape] fall under",
+    "subject": "The Great Escape",
+    "answers": [
+      "War"
+    ],
+    "relations": [
+      "written_by",
+      "written_by_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.75,
+    "train_index": 37255
+  },
+  {
+    "hop": 3,
+    "question": "what are the genres of the movies whose writers also wrote [I Still Know What You Did Last Summer]",
+    "subject": "I Still Know What You Did Last Summer",
+    "answers": [
+      "Comedy"
+    ],
+    "relations": [
+      "written_by",
+      "written_by_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.7142857142857143,
+    "train_index": 6235
+  },
+  {
+    "hop": 3,
+    "question": "what genres are the movies directed by the [Hell in the Pacific] director",
+    "subject": "Hell in the Pacific",
+    "answers": [
+      "Fantasy",
+      "Comedy",
+      "Drama",
+      "Thriller",
+      "Crime",
+      "Romance",
+      "Adventure",
+      "Action"
+    ],
+    "relations": [
+      "directed_by",
+      "written_by_inv",
+      "has_genre"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.05882352941176472,
+    "train_index": 112159
+  },
+  {
+    "hop": 3,
+    "question": "who starred movies for the director of [Gothika]",
+    "subject": "Gothika",
+    "answers": [
+      "Vin Diesel",
+      "Mathieu Kassovitz",
+      "Mélanie Thierry"
+    ],
+    "relations": [
+      "directed_by",
+      "written_by_inv",
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.1428571428571429,
+    "train_index": 2849
+  },
+  {
+    "hop": 3,
+    "question": "who directed films for the writer of [Intersection]",
+    "subject": "Intersection",
+    "answers": [
+      "Claude Sautet"
+    ],
+    "relations": [
+      "written_by",
+      "directed_by_inv",
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.33333333333333337,
+    "train_index": 59928
+  },
+  {
+    "hop": 3,
+    "question": "who are the directors of movies whose writers also wrote [Dragon Seed]",
+    "subject": "Dragon Seed",
+    "answers": [
+      "Sidney Franklin",
+      "Victor Fleming"
+    ],
+    "relations": [
+      "written_by",
+      "written_by_inv",
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.99836867862969,
+    "train_index": 37697
+  },
+  {
+    "hop": 3,
+    "question": "who are the directors of movies whose writers also wrote [The Amazing Spider-Man]",
+    "subject": "The Amazing Spider-Man",
+    "answers": [
+      "David Fincher",
+      "Norman Jewison",
+      "Erick Zonca",
+      "Fred Zinnemann",
+      "Sam Raimi",
+      "Paul Newman",
+      "Adrian Lyne",
+      "Chris Columbus",
+      "Ronald Neame",
+      "Steve Kloves",
+      "Mike Newell",
+      "Curtis Hanson",
+      "Luis Mandoki",
+      "David Yates",
+      "Marc Webb",
+      "Martin Ritt",
+      "Alan J. Pakula",
+      "Roland Emmerich",
+      "Peter Bogdanovich",
+      "Alfonso Cuarón",
+      "Robert Redford",
+      "Michael Hoffman"
+    ],
+    "relations": [
+      "written_by",
+      "written_by_inv",
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.8775510204081632,
+    "train_index": 100662
+  },
+  {
+    "hop": 3,
+    "question": "who starred in the films whose screenwriters also wrote [The Selfish Giant]",
+    "subject": "The Selfish Giant",
+    "answers": [
+      "Michael Wilding",
+      "Diana Wynyard",
+      "Cate Blanchett",
+      "Minnie Driver",
+      "George Sanders",
+      "Hugh Williams",
+      "Ben Barnes",
+      "Charles Laughton",
+      "Douglas Hodge",
+      "Robert Young",
+      "Hurd Hatfield",
+      "Rupert Everett",
+      "Helmut Berger",
+      "Paulette Goddard",
+      "Nickolas Grace"
+    ],
+    "relations": [
+      "written_by",
+      "written_by_inv",
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.9946962391513983,
+    "train_index": 94128
+  },
+  {
+    "hop": 3,
+    "question": "who starred films for the screenwriter of [A Home at the End of the World]",
+    "subject": "A Home at the End of the World",
+    "answers": [
+      "Julianne Moore",
+      "Ed Harris",
+      "Nicole Kidman",
+      "Meryl Streep"
+    ],
+    "relations": [
+      "written_by",
+      "written_by_inv",
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.9936808846761453,
+    "train_index": 23012
+  },
+  {
+    "hop": 3,
+    "question": "what are the languages spoken in the films written by [The City of Your Final Destination] screenwriters",
+    "subject": "The City of Your Final Destination",
+    "answers": [
+      "English"
+    ],
+    "relations": [
+      "written_by",
+      "written_by_inv",
+      "in_language"
+    ],
+    "best_f1": 1.0,
+    "margin": 1.0,
+    "train_index": 32424
+  },
+  {
+    "hop": 3,
+    "question": "when did the movies written by [Kill Switch] writers release",
+    "subject": "Kill Switch",
+    "answers": [
+      "2005",
+      "2007",
+      "1988",
+      "2006",
+      "2010"
+    ],
+    "relations": [
+      "starred_actors",
+      "written_by_inv",
+      "release_year"
+    ],
+    "best_f1": 0.9090909090909091,
+    "margin": 0.0,
+    "train_index": 26755
+  },
+  {
+    "hop": 3,
+    "question": "what are the genres of the movies whose writers also wrote [Faithful]",
+    "subject": "Faithful",
+    "answers": [
+      "Crime",
+      "Drama"
+    ],
+    "relations": [
+      "starred_actors",
+      "written_by_inv",
+      "has_genre"
+    ],
+    "best_f1": 0.8,
+    "margin": 0.0,
+    "train_index": 74711
+  },
+  {
+    "hop": 3,
+    "question": "what genres are the movies starred by [Kikujiro] actors",
+    "subject": "Kikujiro",
+    "answers": [
+      "Documentary",
+      "Action"
+    ],
+    "relations": [
+      "directed_by",
+      "starred_actors_inv",
+      "has_genre"
+    ],
+    "best_f1": 0.8,
+    "margin": 0.0,
+    "train_index": 86034
+  },
+  {
+    "hop": 3,
+    "question": "what are the languages spoken in the movies written by [The Valet] writers",
+    "subject": "The Valet",
+    "answers": [
+      "French",
+      "English"
+    ],
+    "relations": [
+      "directed_by",
+      "written_by_inv",
+      "in_language"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.0,
+    "train_index": 104310
+  },
+  {
+    "hop": 3,
+    "question": "what are the languages spoken in the movies starred by [On the Double] actors",
+    "subject": "On the Double",
+    "answers": [
+      "English"
+    ],
+    "relations": [
+      "has_tags",
+      "has_tags_inv",
+      "in_language"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.0,
+    "train_index": 90082
+  },
+  {
+    "hop": 3,
+    "question": "what languages are the movies that share actors with [Omar Killed Me] in",
+    "subject": "Omar Killed Me",
+    "answers": [
+      "French"
+    ],
+    "relations": [
+      "directed_by",
+      "starred_actors_inv",
+      "in_language"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.0,
+    "train_index": 46516
+  },
+  {
+    "hop": 3,
+    "question": "the movies written by the screenwriter of [The Gunman] were directed by who",
+    "subject": "The Gunman",
+    "answers": [
+      "Sean Penn"
+    ],
+    "relations": [
+      "starred_actors",
+      "directed_by_inv",
+      "directed_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.33333333333333337,
+    "train_index": 74337
+  },
+  {
+    "hop": 3,
+    "question": "which person wrote the films acted by the actors in [Wings of Hope]",
+    "subject": "Wings of Hope",
+    "answers": [
+      "Zak Penn",
+      "Denis Reichle",
+      "Ramin Bahrani",
+      "Werner Herzog"
+    ],
+    "relations": [
+      "directed_by",
+      "starred_actors_inv",
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.0,
+    "train_index": 104780
+  },
+  {
+    "hop": 3,
+    "question": "who acted in the films written by the screenwriter of [A Little Romance]",
+    "subject": "A Little Romance",
+    "answers": [
+      "Mary Tyler Moore"
+    ],
+    "relations": [
+      "written_by",
+      "directed_by_inv",
+      "starred_actors"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.6,
+    "train_index": 38693
+  },
+  {
+    "hop": 3,
+    "question": "which person wrote the movies directed by the director of [Kiss of the Dragon]",
+    "subject": "Kiss of the Dragon",
+    "answers": [
+      "Christian Clavier",
+      "Chris Nahon",
+      "Franck Ollivier"
+    ],
+    "relations": [
+      "directed_by",
+      "written_by_inv",
+      "written_by"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.25,
+    "train_index": 87950
+  },
+  {
+    "hop": 3,
+    "question": "the films that share screenwriters with [Miss Congeniality] were released in which years",
+    "subject": "Miss Congeniality",
+    "answers": [
+      "2007",
+      "2014",
+      "2009",
+      "2002"
+    ],
+    "relations": [
+      "written_by",
+      "directed_by_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.11111111111111116,
+    "train_index": 96550
+  },
+  {
+    "hop": 3,
+    "question": "the movies that share actors with the movie [Crime Story] were released in which years",
+    "subject": "Crime Story",
+    "answers": [
+      "1995",
+      "1990",
+      "2000",
+      "2002",
+      "1997",
+      "2007",
+      "1986",
+      "1983",
+      "2001",
+      "2008",
+      "2003",
+      "1999",
+      "2011",
+      "2010",
+      "2004",
+      "1984",
+      "1993",
+      "1980",
+      "1988",
+      "1978",
+      "1998",
+      "2005",
+      "2009",
+      "1992",
+      "1979",
+      "1985"
+    ],
+    "relations": [
+      "directed_by",
+      "starred_actors_inv",
+      "release_year"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.0,
+    "train_index": 79326
+  },
+  {
+    "hop": 3,
+    "question": "who are the directors that the actors in their films also appear in the film [The War on Democracy]",
+    "subject": "The War on Democracy",
+    "answers": [
+      "John Pilger",
+      "Sean Crotty",
+      "Tony Stark"
+    ],
+    "relations": [
+      "directed_by",
+      "starred_actors_inv",
+      "directed_by"
+    ],
+    "best_f1": 0.8571428571428571,
+    "margin": 0.0,
+    "train_index": 34649
+  },
+  {
+    "hop": 3,
+    "question": "what are the primary languages in the films written by the screenwriter of [Werner Herzog Eats His Shoe]",
+    "subject": "Werner Herzog Eats His Shoe",
+    "answers": [
+      "Lao",
+      "German",
+      "Spanish",
+      "Tibetan"
+    ],
+    "relations": [
+      "starred_actors",
+      "directed_by_inv",
+      "in_language"
+    ],
+    "best_f1": 1.0,
+    "margin": 0.0,
+    "train_index": 33038
+  }
+]
