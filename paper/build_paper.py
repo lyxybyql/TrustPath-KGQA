@@ -19,6 +19,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import content  # noqa: E402
+import omml as om  # noqa: E402
 
 
 TEMPLATE = Path(r"C:\Users\Administrator\Downloads\2 期末课程论文模版.docx")
@@ -36,14 +37,19 @@ def set_run_font(run, size=10.5, east="宋体", ascii_font="Times New Roman", bo
 
 
 def add_rich(paragraph, text, size=10.5, east="宋体", ascii_font="Times New Roman", color=None):
-    parts = re.split(r"(\*\*.*?\*\*)", text)
+    text = om.apply_inline_markup(text)
+    parts = re.split(r"(\*\*.*?\*\*|⟦[A-Za-z0-9_]+⟧)", text)
     for part in parts:
         if not part:
             continue
-        bold = part.startswith("**") and part.endswith("**")
-        value = part[2:-2] if bold else part
-        run = paragraph.add_run(value)
-        set_run_font(run, size=size, east=east, ascii_font=ascii_font, bold=bold, color=color)
+        if part.startswith("⟦") and part.endswith("⟧"):
+            tag = part[1:-1]
+            paragraph._p.append(om.omath(om.inline_math(tag), display=False))
+        else:
+            bold = part.startswith("**") and part.endswith("**")
+            value = part[2:-2] if bold else part
+            run = paragraph.add_run(value)
+            set_run_font(run, size=size, east=east, ascii_font=ascii_font, bold=bold, color=color)
 
 
 def shade(cell, fill):
@@ -175,9 +181,9 @@ def rebuild_cover_field(paragraph, label, value, value_size=15):
 def edit_cover(doc, args):
     p = doc.paragraphs
     replace_text(p[3], content.COVER_TITLE_1)
-    set_run_font(p[3].runs[0], size=23, east="黑体", bold=True, color="0000FF")
+    set_run_font(p[3].runs[0], size=23, east="黑体", bold=True, color="000000")
     replace_text(p[4], content.COVER_TITLE_2)
-    set_run_font(p[4].runs[0], size=18, east="黑体", bold=True, color="0000FF")
+    set_run_font(p[4].runs[0], size=18, east="黑体", bold=True, color="000000")
     p[3].paragraph_format.line_spacing = 1.15
     p[4].paragraph_format.line_spacing = 1.15
     rebuild_cover_field(p[9], "专    业：", args.major)
@@ -288,7 +294,7 @@ def add_caption(doc, caption, before=False):
     p.paragraph_format.space_after = Pt(3 if before else 7)
     p.paragraph_format.keep_with_next = before
     run = p.add_run(caption)
-    set_run_font(run, size=9.2, east="宋体", ascii_font="Times New Roman", bold=True, color="173B57")
+    set_run_font(run, size=9.2, east="宋体", ascii_font="Times New Roman", bold=True, color="000000")
     return p
 
 
@@ -321,7 +327,7 @@ def build(args):
                 p.paragraph_format.page_break_before = True
                 first = False
             run = p.add_run(block[1])
-            set_run_font(run, size=13.2, east="黑体", ascii_font="Times New Roman", bold=True, color="173B57")
+            set_run_font(run, size=13.2, east="黑体", ascii_font="Times New Roman", bold=True, color="000000")
         elif kind == "h2":
             p = doc.add_paragraph()
             p.paragraph_format.space_before = Pt(8)
@@ -329,7 +335,7 @@ def build(args):
             p.paragraph_format.keep_with_next = True
             p.paragraph_format.line_spacing = 1.15
             run = p.add_run(block[1])
-            set_run_font(run, size=11.3, east="黑体", ascii_font="Times New Roman", bold=True, color="1F4E6B")
+            set_run_font(run, size=11.3, east="黑体", ascii_font="Times New Roman", bold=True, color="000000")
         elif kind == "p":
             p = doc.add_paragraph()
             p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
@@ -351,10 +357,16 @@ def build(args):
             p = doc.add_paragraph()
             p.alignment = WD_ALIGN_PARAGRAPH.CENTER
             p.paragraph_format.line_spacing = 1.15
-            p.paragraph_format.space_before = Pt(2)
-            p.paragraph_format.space_after = Pt(3)
-            run = p.add_run(block[1])
-            set_run_font(run, size=10.2, east="宋体", ascii_font="Cambria Math", italic=False)
+            p.paragraph_format.space_before = Pt(3)
+            p.paragraph_format.space_after = Pt(4)
+            builders = {
+                "exec": om.equation_exec,
+                "lexical": om.equation_lexical,
+                "dense": om.equation_dense,
+                "score": om.equation_score,
+                "calibrator": om.equation_calibrator,
+            }
+            p._p.append(om.omath(builders[block[1]](), display=True))
         elif kind == "figure":
             p = doc.add_paragraph()
             p.alignment = WD_ALIGN_PARAGRAPH.CENTER
@@ -413,7 +425,7 @@ def build(args):
     p.paragraph_format.space_after = Pt(5)
     p.paragraph_format.line_spacing = 1.13
     run = p.add_run(content.TITLE)
-    set_run_font(run, size=18.2, east="黑体", ascii_font="Times New Roman", bold=True, color="173B57")
+    set_run_font(run, size=18.2, east="黑体", ascii_font="Times New Roman", bold=True, color="000000")
     p = new_front_paragraph()
     p.paragraph_format.space_after = Pt(1)
     run = p.add_run(args.name)
@@ -434,7 +446,7 @@ def build(args):
     p.paragraph_format.space_before = Pt(3)
     p.paragraph_format.space_after = Pt(2)
     r = p.add_run("摘  要：")
-    set_run_font(r, size=9.6, east="黑体", bold=True, color="173B57")
+    set_run_font(r, size=9.6, east="黑体", bold=True, color="000000")
     add_rich(p, content.ABSTRACT, size=9.6)
     p = new_front_paragraph(WD_ALIGN_PARAGRAPH.JUSTIFY)
     p.paragraph_format.left_indent = Cm(0.18)
@@ -449,7 +461,7 @@ def build(args):
     p.paragraph_format.space_before = Pt(4)
     p.paragraph_format.space_after = Pt(2)
     r = p.add_run(content.EN_TITLE)
-    set_run_font(r, size=10.2, east="Times New Roman", bold=True, color="173B57")
+    set_run_font(r, size=10.2, east="Times New Roman", bold=True, color="000000")
     p = new_front_paragraph(WD_ALIGN_PARAGRAPH.JUSTIFY)
     p.paragraph_format.line_spacing = 1.0
     p.paragraph_format.space_after = Pt(2)

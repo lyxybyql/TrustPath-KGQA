@@ -59,7 +59,7 @@ kgqa-course-project/
 │   ├── fit_calibrator.py         # 300 题拟合校准器，600 题诊断
 │   ├── run_final_test.py         # 冻结配置的测试集评测（含全部基线）
 │   ├── make_figures.py           # 生成论文图 1–4
-│   └── make_demo_video.py        # 用真实运行截图生成 54 秒无声 DEMO
+│   └── record_live_demo.py       # CDP 驱动并录制真实 Gradio 运行过程（非幻灯片）
 ├── data/
 │   ├── metaqa/                   # MetaQA 原始文本（kb、train/dev/test）
 │   └── processed/                # 记忆、嵌入、冻结校准器、开发集预测
@@ -76,7 +76,7 @@ kgqa-course-project/
 │   ├── build_paper.py
 │   └── figures/
 ├── demo/
-│   ├── TrustPath_KGQA_DEMO.mp4   # 54 s，1280×720，无声，由真实运行界面截图制作
+│   ├── TrustPath_KGQA_DEMO.mp4   # 29.9 s，1600×1000，10 fps，真实运行录屏（无声）
 │   ├── app_initial.png
 │   ├── app_result_twiggy.png     # 正确接受并给出见证路径
 │   └── app_result_abstain.png    # 低置信度拒答
@@ -185,8 +185,8 @@ $py = 'D:\Anaconda_envs\envs\rag_lowres\python.exe'
 # 7) 重新生成论文 DOCX（作者信息已作为默认值写入 build_paper.py）
 & $py paper/build_paper.py --out paper/TrustPath_KGQA_课程论文.docx
 
-# 8) 可选：用真实界面截图重做 54 秒无声演示视频
-& $py scripts/make_demo_video.py
+# 8) 可选：重录真实运行视频（先启动 app.py，并按 record_live_demo.py 文档启动调试 Chrome）
+& $py scripts/record_live_demo.py
 ```
 
 说明：步骤 3 逐题调用本地 Qwen，结果保存在 `data/processed/dev_trustpath_search_k6.json`；步骤 4 仅使用其中 300 题（每跳 100 题，numpy seed 42）拟合，剩余 600 题做校准诊断。测试集与校准器完全隔离。`run_final_test.py` 还保存了全部 900 题的候选、LLM 票选、校准置信度和基线命中，便于审计。
@@ -212,7 +212,7 @@ $py = 'D:\Anaconda_envs\envs\rag_lowres\python.exe'
 - 当前实体链接依赖数据集方括号或最长名称匹配；知识图谱按标题合并同名作品，金标准答集有时是合法路径输出的子集，因此主指标为 Hit@1 并辅以 F1/EM。
 - MCTS 与 GA 在本文小候选空间中的边际收益有限，论文如实报告该负结果，而不是把“模块更多”当作性能。
 - 校准能降低期望风险，但不能保证所有被接受答案正确；τ=0.9 时仍有 14 个错误。高风险应用应人工复核。
-- 演示视频是无声的屏幕演示，由真实运行界面截图和实测结果制作；不是带旁白的录屏。
+- `demo/TrustPath_KGQA_DEMO.mp4` 是真实项目运行录屏（无声）：浏览器中逐字输入问题、点击运行、等待本地 GPU 推理、展示证据路径，然后切换到 3 跳拒答案例；全部帧来自运行中的 Gradio 页面，不含幻灯片或 PPT。
 - 论文作者信息与 GitHub 仓库已按作者提供的信息填写并公开：<https://github.com/lyxybyql/TrustPath-KGQA>。
 
 ## 数据与引用
